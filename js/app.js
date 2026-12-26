@@ -218,7 +218,9 @@
   function closeProfileModal() {
     profileModal.classList.remove("show");
     profileModal.setAttribute("aria-hidden", "true");
-    document.body.classList.remove("locked");
+    if (!lightboxModal.classList.contains("show")) {
+      document.body.classList.remove("locked");
+    }
   }
 
   closeProfileBtn.addEventListener("click", closeProfileModal);
@@ -226,11 +228,215 @@
     if (e.target === profileModal) closeProfileModal();
   });
 
+  /* --------------------------------------------------------------------------
+     5. PHẦN 4 — TRIỂN LÃM 13 SẢN PHẨM, BỘ LỌC NHÓM & LIGHTBOX
+     -------------------------------------------------------------------------- */
+  const filterBar = document.getElementById("filterBar");
+  const exhibitionContainer = document.getElementById("exhibitionContainer");
+  const lightboxModal = document.getElementById("lightboxModal");
+  const closeLightboxBtn = document.getElementById("closeLightboxBtn");
+  const lightboxImg = document.getElementById("lightboxImg");
+  const lightboxGroup = document.getElementById("lightboxGroup");
+  const lightboxTitle = document.getElementById("lightboxTitle");
+  const lightboxDesc = document.getElementById("lightboxDesc");
+  const lightboxActions = document.getElementById("lightboxActions");
+  const lightboxPrev = document.getElementById("lightboxPrev");
+  const lightboxNext = document.getElementById("lightboxNext");
+
+  let activeFilter = "all";
+  let visibleProducts = [...DATA.products];
+  let currentLightboxIndex = 0;
+
+  function renderFilterTabs() {
+    filterBar.innerHTML = "";
+    DATA.productGroups.forEach((group) => {
+      const count =
+        group.key === "all"
+          ? DATA.products.length
+          : DATA.products.filter((p) => p.group === group.key).length;
+
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "filter-tab" + (activeFilter === group.key ? " active" : "");
+      btn.setAttribute("role", "tab");
+      btn.setAttribute("aria-selected", String(activeFilter === group.key));
+      btn.innerHTML = `<span>${group.shortLabel}</span><span class="tab-count">${count}</span>`;
+      btn.title = group.label;
+
+      btn.addEventListener("click", () => {
+        activeFilter = group.key;
+        renderFilterTabs();
+        renderExhibition();
+      });
+
+      filterBar.appendChild(btn);
+    });
+  }
+
+  function createProductCard(product, idxInVisible) {
+    const card = document.createElement("article");
+    card.className = "product-card reveal visible" + (product.featured ? " featured" : "");
+
+    const liveBadge = product.linkUrl
+      ? `<span class="product-tag-live">Trực tuyến</span>`
+      : "";
+
+    const primaryAction = product.linkUrl
+      ? `<a href="${product.linkUrl}" target="_blank" rel="noopener noreferrer" class="btn-experience">${product.linkLabel || "TRẢI NGHIỆM NGAY"} <span aria-hidden="true">↗</span></a>`
+      : `<button type="button" class="btn-preview-link" data-open-lightbox="${idxInVisible}">Xem lớn</button>`;
+
+    card.innerHTML = `
+      <div class="product-media" role="button" tabindex="0" aria-label="Phóng to hình ảnh ${product.title}">
+        ${liveBadge}
+        <img src="${product.image}" alt="${product.title}" loading="lazy">
+        <div class="media-zoom-hint"><span>Xem lớn</span></div>
+      </div>
+      <div class="product-body">
+        <div class="product-meta">
+          <span>Hiện vật ${product.id}</span>
+          <span>Nhóm ${product.group}</span>
+        </div>
+        <h4 class="product-title">${product.title}</h4>
+        <p class="product-desc">${product.description}</p>
+        <div class="product-footer">
+          <span class="product-status">${product.statusNote || ""}</span>
+          ${primaryAction}
+        </div>
+      </div>
+    `;
+
+    const media = card.querySelector(".product-media");
+    media.addEventListener("click", () => openLightbox(idxInVisible));
+    media.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openLightbox(idxInVisible);
+      }
+    });
+
+    const previewBtn = card.querySelector("[data-open-lightbox]");
+    if (previewBtn) {
+      previewBtn.addEventListener("click", () => openLightbox(idxInVisible));
+    }
+
+    return card;
+  }
+
+  function renderExhibition() {
+    exhibitionContainer.innerHTML = "";
+    visibleProducts =
+      activeFilter === "all"
+        ? [...DATA.products]
+        : DATA.products.filter((p) => p.group === activeFilter);
+
+    const groupsToShow =
+      activeFilter === "all"
+        ? DATA.productGroups.filter((g) => g.key !== "all")
+        : DATA.productGroups.filter((g) => g.key === activeFilter);
+
+    let runningIndex = 0;
+
+    groupsToShow.forEach((group) => {
+      const items = visibleProducts.filter((p) => p.group === group.key);
+      if (!items.length) return;
+
+      const wrapper = document.createElement("div");
+      wrapper.className = "exhibition-group";
+
+      const gridClass =
+        items.length === 1
+          ? "product-grid single-col"
+          : items.length === 2
+            ? "product-grid two-col"
+            : "product-grid";
+
+      wrapper.innerHTML = `
+        <div class="group-header">
+          <h3>${group.label}</h3>
+          <span class="group-count-badge">${String(items.length).padStart(2, "0")} sản phẩm</span>
+        </div>
+        <div class="${gridClass}"></div>
+      `;
+
+      const grid = wrapper.querySelector(".product-grid");
+      items.forEach((product) => {
+        const card = createProductCard(product, runningIndex);
+        grid.appendChild(card);
+        runningIndex++;
+      });
+
+      exhibitionContainer.appendChild(wrapper);
+    });
+  }
+
+  function updateLightboxContent() {
+    const product = visibleProducts[currentLightboxIndex];
+    if (!product) return;
+
+    lightboxImg.src = product.image;
+    lightboxImg.alt = product.title;
+    lightboxGroup.textContent = `${product.groupName} · Hiện vật ${product.id}`;
+    lightboxTitle.textContent = product.title;
+    lightboxDesc.textContent = product.description;
+
+    if (product.linkUrl) {
+      lightboxActions.innerHTML = `
+        <a href="${product.linkUrl}" target="_blank" rel="noopener noreferrer" class="btn-experience">
+          ${product.linkLabel || "TRẢI NGHIỆM NGAY"} <span aria-hidden="true">↗</span>
+        </a>
+      `;
+    } else {
+      lightboxActions.innerHTML = "";
+    }
+
+    const showNav = visibleProducts.length > 1;
+    lightboxPrev.style.display = showNav ? "grid" : "none";
+    lightboxNext.style.display = showNav ? "grid" : "none";
+  }
+
+  function openLightbox(index) {
+    currentLightboxIndex = index;
+    updateLightboxContent();
+    lightboxModal.classList.add("show");
+    lightboxModal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("locked");
+    closeLightboxBtn.focus();
+  }
+
+  function closeLightbox() {
+    lightboxModal.classList.remove("show");
+    lightboxModal.setAttribute("aria-hidden", "true");
+    if (!profileModal.classList.contains("show")) {
+      document.body.classList.remove("locked");
+    }
+  }
+
+  function stepLightbox(delta) {
+    if (visibleProducts.length <= 1) return;
+    currentLightboxIndex =
+      (currentLightboxIndex + delta + visibleProducts.length) % visibleProducts.length;
+    updateLightboxContent();
+  }
+
+  closeLightboxBtn.addEventListener("click", closeLightbox);
+  lightboxPrev.addEventListener("click", () => stepLightbox(-1));
+  lightboxNext.addEventListener("click", () => stepLightbox(1));
+  lightboxModal.addEventListener("click", (e) => {
+    if (e.target === lightboxModal) closeLightbox();
+  });
+
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && profileModal.classList.contains("show")) {
-      closeProfileModal();
+    if (e.key === "Escape") {
+      if (lightboxModal.classList.contains("show")) closeLightbox();
+      if (profileModal.classList.contains("show")) closeProfileModal();
+    } else if (lightboxModal.classList.contains("show")) {
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+      if (e.key === "ArrowRight") stepLightbox(1);
     }
   });
+
+  renderFilterTabs();
+  renderExhibition();
 
   /* --------------------------------------------------------------------------
      6. NHẠC NỀN TÙY CHỌN (Mặc định tắt — Hỗ trợ danh sách 2 ca khúc MP3)
