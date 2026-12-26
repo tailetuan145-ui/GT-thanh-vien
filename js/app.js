@@ -321,13 +321,13 @@
 
     const primaryAction = product.linkUrl
       ? `<a href="${product.linkUrl}" target="_blank" rel="noopener noreferrer" class="btn-experience">${product.linkLabel || "TRẢI NGHIỆM NGAY"} <span aria-hidden="true">↗</span></a>`
-      : `<button type="button" class="btn-preview-link" data-open-lightbox="${idxInVisible}">Xem lớn</button>`;
+      : `<button type="button" class="btn-preview-link" data-open-lightbox="${idxInVisible}">Xem chi tiết</button>`;
 
     card.innerHTML = `
-      <div class="product-media" role="button" tabindex="0" aria-label="Phóng to hình ảnh ${product.title}">
+      <div class="product-media" role="button" tabindex="0" aria-label="Xem chi tiết ${product.title}">
         ${liveBadge}
         <img src="${product.image}" alt="${product.title}" loading="lazy">
-        <div class="media-zoom-hint"><span>Xem lớn</span></div>
+        <div class="media-zoom-hint"><span>Xem chi tiết</span></div>
       </div>
       <div class="product-body">
         <div class="product-meta">

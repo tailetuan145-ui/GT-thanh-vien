@@ -2299,45 +2299,131 @@ button {
   font-weight: 600;
 }
 
-/* --- PHẦN 3: HỒ SƠ THÀNH VIÊN (Căn khít tỷ lệ 3:2 của ảnh nền 1920x1280) --- */
+/* --- PHẦN 3: HỒ SƠ THÀNH VIÊN (Bố cục tách lớp các thành phần trên nền bàn gỗ) --- */
 .members-section {
+  position: relative;
+  overflow: hidden;
   background:
-    url('../images/bg-members-dossier-custom.jpg') center center / cover no-repeat,
+    url('../images/dossier/dossier-base.jpg') center center / cover no-repeat,
     #23100a;
-  padding: clamp(112px, 11.2vw, 178px) clamp(24px, 11vw, 190px) clamp(84px, 8.8vw, 145px);
+  padding: clamp(56px, 6.5vw, 96px) clamp(20px, 5vw, 64px) clamp(76px, 8.5vw, 130px);
   border-top: 1px solid rgba(212, 175, 100, 0.42);
   border-bottom: 1px solid rgba(212, 175, 100, 0.42);
 }
 
-@media (min-width: 1081px) {
-  .members-section {
-    aspect-ratio: 1920 / 1280;
-    max-width: 1920px;
-    margin: 0 auto;
-    padding: clamp(118px, 12.2vw, 232px) clamp(150px, 14vw, 280px) clamp(76px, 8.2vw, 155px);
-    background-size: 100% 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-
-  .members-section .member-grid {
-    gap: clamp(18px, 1.9vw, 28px) clamp(12px, 1.3vw, 20px);
-  }
-
-  .members-section .member-card {
-    padding: 10px 8px 10px;
-  }
-
-  .members-section .member-name {
-    font-size: clamp(0.86rem, 1.05vw, 1.02rem);
-  }
+.members-section .section-inner {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
 }
 
-.members-section .section-inner {
-  width: 100%;
-  max-width: 1060px;
-  margin: 0 auto;
+/* Lớp đạo cụ trang trí xung quanh vùng giấy cổ */
+.dossier-props {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+  z-index: 2;
+}
+
+.dprop {
+  position: absolute;
+  height: auto;
+  filter: drop-shadow(0 12px 18px rgba(14, 5, 2, 0.48));
+}
+
+.dprop-building {
+  top: 7%;
+  left: 11%;
+  width: clamp(110px, 12.5vw, 200px);
+  transform: rotate(-4deg);
+}
+
+.dprop-fingerprint {
+  top: 23%;
+  left: -1.5%;
+  width: clamp(120px, 13.5vw, 225px);
+  transform: rotate(-7deg);
+}
+
+.dprop-magnifier {
+  top: 15%;
+  left: -1%;
+  width: clamp(115px, 12vw, 200px);
+  transform: rotate(22deg);
+  z-index: 3;
+}
+
+.dprop-pen-side {
+  top: 30%;
+  right: 1%;
+  width: clamp(120px, 12vw, 200px);
+  transform: rotate(38deg);
+}
+
+.dprop-binder {
+  bottom: -2%;
+  left: 1%;
+  width: clamp(190px, 21vw, 330px);
+}
+
+.dprop-photos-bottom {
+  bottom: -1%;
+  left: 25%;
+  width: clamp(190px, 21vw, 330px);
+}
+
+.dprop-pen-bottom {
+  bottom: 1.5%;
+  right: 22%;
+  width: clamp(150px, 16vw, 250px);
+  transform: rotate(-3deg);
+}
+
+.dprop-notebook {
+  bottom: -1.5%;
+  right: -1%;
+  width: clamp(160px, 17vw, 275px);
+}
+
+.dossier-stamp-floating {
+  position: absolute;
+  top: 10%;
+  right: 12.5%;
+  transform: rotate(-7deg);
+  border: 3px double #8c1a22;
+  border-radius: 6px;
+  padding: 6px 16px;
+  color: #8c1a22;
+  text-align: center;
+  opacity: 0.85;
+  background: rgba(244, 224, 176, 0.28);
+  box-shadow: 0 2px 6px rgba(92, 24, 22, 0.14);
+}
+
+.dossier-stamp-floating span {
+  display: block;
+  font-family: var(--serif);
+  font-size: clamp(11px, 1.15vw, 17px);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.15;
+}
+
+.dossier-stamp-floating small {
+  display: block;
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+/* 3 Huy hiệu trên đỉnh tiêu đề */
+.dossier-emblems {
+  width: clamp(170px, 18vw, 250px);
+  height: auto;
+  margin: 0 auto 12px;
+  filter: drop-shadow(0 4px 10px rgba(48, 22, 8, 0.22));
 }
 
 .dossier-head {
@@ -2345,7 +2431,7 @@ button {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  margin-bottom: clamp(18px, 2.2vw, 28px);
+  margin-bottom: clamp(22px, 2.5vw, 34px);
 }
 
 .dossier-head .section-kicker {
@@ -2355,8 +2441,8 @@ button {
 
 .dossier-title-stamp {
   display: inline-block;
-  margin: 0 auto 8px;
-  padding: 6px 24px;
+  margin: 0 auto 10px;
+  padding: 7px 26px;
   border: 2px dashed rgba(132, 24, 34, 0.65);
   border-radius: 6px;
   background: rgba(255, 248, 232, 0.48);
@@ -2374,6 +2460,25 @@ button {
   font-weight: 500;
   font-size: clamp(0.84rem, 1.05vw, 0.94rem);
   margin: 0 auto;
+}
+
+@media (max-width: 1180px) {
+  .dprop-building,
+  .dprop-fingerprint,
+  .dprop-magnifier,
+  .dprop-pen-side,
+  .dossier-stamp-floating {
+    opacity: 0.72;
+  }
+}
+
+@media (max-width: 960px) {
+  .dossier-props {
+    display: none;
+  }
+  .members-section {
+    padding: 58px 20px 64px;
+  }
 }
 
 .dossier-head {
