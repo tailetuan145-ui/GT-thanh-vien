@@ -9,29 +9,58 @@
      -------------------------------------------------------------------------- */
   const introOverlay = document.getElementById("introOverlay");
   const archiveEnvelope = document.getElementById("archiveEnvelope");
+  const starBurstLayer = document.getElementById("starBurstLayer");
   const enterSiteBtn = document.getElementById("enterSiteBtn");
   const siteMain = document.getElementById("siteMain");
   let introOpened = false;
 
+  function spawnStarBurst() {
+    if (!starBurstLayer) return;
+    const symbols = ["★", "✦", "✧", "★", "✦"];
+    const count = 16;
+    for (let i = 0; i < count; i++) {
+      const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.25;
+      const dist = 95 + Math.random() * 115;
+      const el = document.createElement("span");
+      el.className = "burst-star";
+      el.textContent = symbols[i % symbols.length];
+      el.style.fontSize = `${10 + Math.random() * 12}px`;
+      el.style.setProperty("--bx", `${Math.round(Math.cos(angle) * dist)}px`);
+      el.style.setProperty("--by", `${Math.round(Math.sin(angle) * dist - 20)}px`);
+      el.style.setProperty("--br", `${Math.round((Math.random() - 0.5) * 320)}deg`);
+      el.style.animationDelay = `${Math.round(Math.random() * 90)}ms`;
+      starBurstLayer.appendChild(el);
+    }
+  }
+
   function openExhibition() {
     if (introOpened) return;
     introOpened = true;
-    archiveEnvelope.classList.add("open");
     enterSiteBtn.disabled = true;
 
+    // 1. Phá dấu sáp + vòng sóng vàng + mở nắp + bung tia sao vàng
+    archiveEnvelope.classList.add("open");
+    spawnStarBurst();
+
+    // 2. Sau khi rút nhẹ hồ sơ, cả phong bì nhún nhẹ rồi bay vút lên
+    setTimeout(() => {
+      archiveEnvelope.classList.add("fly-away");
+    }, 680);
+
+    // 3. Làm mờ nền chào mừng & lộ Hero chính mượt mà (~1.45s tổng)
     setTimeout(() => {
       introOverlay.classList.add("dismiss");
       siteMain.classList.add("ready");
       document.body.classList.remove("locked");
       window.scrollTo({ top: 0, behavior: "auto" });
       observeReveals();
-    }, 1050);
+    }, 980);
 
     setTimeout(() => {
       if (introOverlay && introOverlay.parentNode) {
         introOverlay.parentNode.removeChild(introOverlay);
       }
-    }, 2000);
+    }, 1900);
   }
 
   enterSiteBtn.addEventListener("click", openExhibition);
