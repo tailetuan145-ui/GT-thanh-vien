@@ -1835,201 +1835,14 @@ button {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
-  #goldCanvas,
-  .silk-curtain {
+  #goldCanvas {
     display: none;
-  }
-  .marquee-track {
-    animation: none !important;
   }
 }
 
 /* ============================================================================
-   NÂNG CẤP HIỆU ỨNG MỞ HỒ SƠ MƯỢT MÀ, CHẠY CHỮ, MÀN LỤA & TRÌNH PHÁT NHẠC
+   TRÌNH ĐIỀU KHIỂN NHẠC NỀN THU GỌN (Kèm thanh chỉnh âm lượng)
    ============================================================================ */
-
-/* Thanh tiến trình đọc trang màu vàng kim ở mép trên Header */
-.scroll-progress {
-  position: absolute;
-  top: 0;
-  left: 0;
-  height: 2.5px;
-  width: 0%;
-  background: linear-gradient(90deg, #b88a38, #f4df9e, #d4af64);
-  box-shadow: 0 0 10px rgba(242, 220, 159, 0.55);
-  transition: width 0.08s linear;
-  z-index: 60;
-}
-
-/* Hiệu ứng nhịp thở ánh sáng ở con dấu sáp vàng & phong bì mượt hơn */
-@keyframes sealPulse {
-  0%, 100% {
-    box-shadow: 0 6px 16px rgba(24, 4, 8, 0.55), 0 0 0 0 rgba(242, 220, 159, 0.45);
-  }
-  50% {
-    box-shadow: 0 8px 22px rgba(24, 4, 8, 0.6), 0 0 0 12px rgba(242, 220, 159, 0);
-  }
-}
-
-@keyframes floatGentle {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-6px); }
-}
-
-.archive-envelope:not(.open) {
-  animation: floatGentle 4.2s ease-in-out infinite;
-}
-
-.archive-envelope:not(.open) .env-seal {
-  animation: sealPulse 2.6s ease-in-out infinite;
-}
-
-.archive-envelope.open {
-  transform: scale(1.03);
-  transition: transform 0.9s var(--ease);
-}
-
-.archive-envelope.open .env-dossier {
-  transform: translateY(-112px) scale(1.05);
-  box-shadow: 0 22px 44px rgba(10, 2, 4, 0.5), inset 0 0 0 5px #fffaf0, inset 0 0 0 6px rgba(180, 138, 63, 0.55);
-  transition-delay: 0.24s;
-}
-
-/* Màn lụa đỏ đô tách đôi mượt mà khi vào triển lãm */
-.silk-curtain {
-  position: fixed;
-  top: 0;
-  bottom: 0;
-  width: 50.5vw;
-  z-index: 95;
-  pointer-events: none;
-  opacity: 0;
-  transition: transform 1.05s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.25s ease;
-}
-
-.silk-curtain.left {
-  left: 0;
-  background: linear-gradient(90deg, #21050a 0%, #4d0e1a 82%, #681625 100%);
-  border-right: 1px solid rgba(212, 175, 100, 0.45);
-  transform: translateX(0);
-}
-
-.silk-curtain.right {
-  right: 0;
-  background: linear-gradient(270deg, #21050a 0%, #4d0e1a 82%, #681625 100%);
-  border-left: 1px solid rgba(212, 175, 100, 0.45);
-  transform: translateX(0);
-}
-
-.silk-curtain.active {
-  opacity: 1;
-}
-
-.silk-curtain.left.parted {
-  transform: translateX(-102%);
-}
-
-.silk-curtain.right.parted {
-  transform: translateX(102%);
-}
-
-/* Hiệu ứng mở màn cho chữ Hero sau khi vén màn lụa */
-.hero-inner > * {
-  opacity: 0;
-  transform: translateY(22px);
-  transition: opacity 0.85s var(--ease), transform 0.85s var(--ease);
-}
-
-.site-main.ready .hero-inner > * {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.site-main.ready .hero-inner > *:nth-child(1) { transition-delay: 0.12s; }
-.site-main.ready .hero-inner > *:nth-child(2) { transition-delay: 0.22s; }
-.site-main.ready .hero-inner > *:nth-child(3) { transition-delay: 0.32s; }
-.site-main.ready .hero-inner > *:nth-child(4) { transition-delay: 0.42s; }
-.site-main.ready .hero-inner > *:nth-child(5) { transition-delay: 0.50s; }
-.site-main.ready .hero-inner > *:nth-child(6) { transition-delay: 0.56s; }
-.site-main.ready .hero-inner > *:nth-child(7) { transition-delay: 0.64s; }
-.site-main.ready .hero-inner > *:nth-child(8) { transition-delay: 0.74s; }
-
-/* Dải chạy chữ trang trọng (Marquee Ticker) */
-.marquee-band {
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(90deg, #28070d 0%, #4e0f1b 50%, #28070d 100%);
-  border-top: 1px solid rgba(212, 175, 100, 0.45);
-  border-bottom: 1px solid rgba(212, 175, 100, 0.45);
-  padding: 13px 0;
-  color: var(--gold-light);
-  user-select: none;
-}
-
-.marquee-track {
-  display: flex;
-  width: max-content;
-  animation: marqueeScroll 32s linear infinite;
-}
-
-.marquee-band:hover .marquee-track {
-  animation-play-state: paused;
-}
-
-.marquee-group {
-  display: flex;
-  align-items: center;
-  gap: 44px;
-  padding-right: 44px;
-  font-size: 11.5px;
-  font-weight: 600;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
-
-@keyframes marqueeScroll {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-
-/* Hiệu ứng hiện từ từ lên & độ trễ xen kẽ (stagger) */
-.reveal {
-  opacity: 0;
-  transform: translateY(32px) scale(0.985);
-  filter: blur(2px);
-  transition: opacity 0.85s var(--ease), transform 0.85s var(--ease), filter 0.85s var(--ease);
-  will-change: transform, opacity;
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0) scale(1);
-  filter: blur(0);
-}
-
-.member-card.reveal:nth-child(4n+1) { transition-delay: 0.04s; }
-.member-card.reveal:nth-child(4n+2) { transition-delay: 0.12s; }
-.member-card.reveal:nth-child(4n+3) { transition-delay: 0.20s; }
-.member-card.reveal:nth-child(4n+4) { transition-delay: 0.28s; }
-
-/* Hiệu ứng sáng lấp lánh nhẹ cho tiêu đề khối lớn */
-@keyframes goldShimmer {
-  0% { background-position: -200% center; }
-  100% { background-position: 200% center; }
-}
-
-.hero-title,
-.closing-team {
-  background: linear-gradient(110deg, #f2dc9f 15%, #fff9e8 45%, #d4af64 65%, #f2dc9f 90%);
-  background-size: 220% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  animation: goldShimmer 7s linear infinite;
-}
-
-/* Trình điều khiển nhạc nền thu gọn (Bottom-left Pill) */
 .music-pill {
   position: fixed;
   left: 22px;
@@ -2038,18 +1851,18 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  max-width: min(300px, calc(100vw - 96px));
+  max-width: min(440px, calc(100vw - 92px));
   background: rgba(28, 7, 11, 0.92);
-  border: 1px solid rgba(212, 175, 100, 0.52);
+  border: 1px solid rgba(212, 175, 100, 0.5);
   color: var(--gold-light);
-  padding: 9px 12px 9px 14px;
+  padding: 8px 12px 8px 14px;
   border-radius: 999px;
-  box-shadow: 0 12px 28px rgba(10, 2, 4, 0.45);
+  box-shadow: 0 12px 28px rgba(10, 2, 4, 0.42);
   backdrop-filter: blur(10px);
   opacity: 0;
   visibility: hidden;
-  transform: translateY(14px);
-  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s var(--ease);
+  transform: translateY(10px);
+  transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease;
 }
 
 .music-pill.show {
@@ -2061,10 +1874,66 @@ button {
 .music-track-name {
   font-size: 11px;
   font-weight: 500;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  max-width: 170px;
+}
+
+.volume-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-left: 10px;
+  border-left: 1px solid rgba(212, 175, 100, 0.28);
+}
+
+.volume-icon {
+  font-size: 12px;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.volume-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 74px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(242, 220, 159, 0.28);
+  outline: none;
+  cursor: pointer;
+}
+
+.volume-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--gold-light);
+  border: 2px solid var(--wine-deep);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+.volume-slider::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--gold-light);
+  border: 2px solid var(--wine-deep);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+.volume-value {
+  font-size: 10px;
+  color: rgba(242, 220, 159, 0.82);
+  min-width: 28px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
 }
 
 .music-next-btn {
@@ -2109,4 +1978,22 @@ button {
 @keyframes eqBounce {
   0% { height: 3px; opacity: 0.65; }
   100% { height: 12px; opacity: 1; }
+}
+
+@media (max-width: 620px) {
+  .music-pill {
+    left: 14px;
+    bottom: 14px;
+    gap: 8px;
+    padding: 7px 10px 7px 12px;
+  }
+  .music-track-name {
+    max-width: 105px;
+  }
+  .volume-slider {
+    width: 56px;
+  }
+  .volume-value {
+    display: none;
+  }
 }

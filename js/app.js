@@ -11,27 +11,7 @@
   const archiveEnvelope = document.getElementById("archiveEnvelope");
   const enterSiteBtn = document.getElementById("enterSiteBtn");
   const siteMain = document.getElementById("siteMain");
-  const curtainLeft = document.getElementById("curtainLeft");
-  const curtainRight = document.getElementById("curtainRight");
   let introOpened = false;
-
-  function runMetricCountUp() {
-    document.querySelectorAll("[data-count]").forEach((el) => {
-      const target = Number(el.getAttribute("data-count"));
-      const pad = Number(el.getAttribute("data-pad") || 0);
-      const duration = 1200;
-      const startTime = performance.now();
-
-      function frame(now) {
-        const progress = Math.min(1, (now - startTime) / duration);
-        const eased = 1 - Math.pow(1 - progress, 3);
-        const val = Math.round(eased * target);
-        el.textContent = pad ? String(val).padStart(pad, "0") : String(val);
-        if (progress < 1) requestAnimationFrame(frame);
-      }
-      requestAnimationFrame(frame);
-    });
-  }
 
   function openExhibition() {
     if (introOpened) return;
@@ -39,34 +19,19 @@
     archiveEnvelope.classList.add("open");
     enterSiteBtn.disabled = true;
 
-    // Hiện màn lụa đỏ đô rồi tách đôi mượt mà
     setTimeout(() => {
-      if (curtainLeft && curtainRight) {
-        curtainLeft.classList.add("active");
-        curtainRight.classList.add("active");
-      }
       introOverlay.classList.add("dismiss");
+      siteMain.classList.add("ready");
       document.body.classList.remove("locked");
       window.scrollTo({ top: 0, behavior: "auto" });
-
-      requestAnimationFrame(() => {
-        setTimeout(() => {
-          if (curtainLeft && curtainRight) {
-            curtainLeft.classList.add("parted");
-            curtainRight.classList.add("parted");
-          }
-          siteMain.classList.add("ready");
-          runMetricCountUp();
-          observeReveals();
-        }, 140);
-      });
-    }, 980);
+      observeReveals();
+    }, 1050);
 
     setTimeout(() => {
-      if (introOverlay && introOverlay.parentNode) introOverlay.parentNode.removeChild(introOverlay);
-      if (curtainLeft && curtainLeft.parentNode) curtainLeft.parentNode.removeChild(curtainLeft);
-      if (curtainRight && curtainRight.parentNode) curtainRight.parentNode.removeChild(curtainRight);
-    }, 2400);
+      if (introOverlay && introOverlay.parentNode) {
+        introOverlay.parentNode.removeChild(introOverlay);
+      }
+    }, 2000);
   }
 
   enterSiteBtn.addEventListener("click", openExhibition);
@@ -82,8 +47,6 @@
      2. HEADER CỐ ĐỊNH, MENU DI ĐỘNG, SCROLL SPY & BACK TO TOP
      -------------------------------------------------------------------------- */
   const siteHeader = document.getElementById("siteHeader");
-  const scrollProgress = document.getElementById("scrollProgress");
-  const heroInner = document.querySelector(".hero-inner");
   const backToTopBtn = document.getElementById("backToTopBtn");
   const mobileMenuBtn = document.getElementById("mobileMenuBtn");
   const mobileDrawer = document.getElementById("mobileDrawer");
@@ -94,14 +57,6 @@
 
   function onScroll() {
     const y = window.scrollY;
-    const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-    if (scrollProgress) {
-      scrollProgress.style.width = `${Math.min(100, (y / maxScroll) * 100)}%`;
-    }
-    if (heroInner && y < window.innerHeight) {
-      heroInner.style.transform = `translateY(${y * 0.14}px)`;
-    }
-
     siteHeader.classList.toggle("scrolled", y > 40);
     backToTopBtn.classList.toggle("show", y > 520);
 
@@ -463,6 +418,9 @@
   const musicPill = document.getElementById("musicPill");
   const musicTrackName = document.getElementById("musicTrackName");
   const musicNextBtn = document.getElementById("musicNextBtn");
+  const volumeSlider = document.getElementById("volumeSlider");
+  const volumeValue = document.getElementById("volumeValue");
+  const volumeIcon = document.getElementById("volumeIcon");
 
   const playlist = Array.isArray(DATA.playlist) && DATA.playlist.length
     ? DATA.playlist
@@ -471,7 +429,20 @@
   let soundOn = false;
 
   bgMusic.loop = false;
-  bgMusic.volume = 0.55;
+  bgMusic.volume = volumeSlider ? Number(volumeSlider.value) / 100 : 0.55;
+
+  function applyVolume(percent) {
+    const clamped = Math.max(0, Math.min(100, Number(percent)));
+    bgMusic.volume = clamped / 100;
+    bgMusic.muted = clamped === 0;
+    if (volumeValue) volumeValue.textContent = `${clamped}%`;
+    if (volumeIcon) volumeIcon.textContent = clamped === 0 ? "✕" : "♪";
+  }
+
+  if (volumeSlider) {
+    volumeSlider.addEventListener("input", (e) => applyVolume(e.target.value));
+    applyVolume(volumeSlider.value);
+  }
 
   function loadTrack(index) {
     if (!playlist.length) return;
