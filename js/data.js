@@ -8,12 +8,16 @@ window.SAO_VANG_DATA = {
   // Danh sách nhạc nền (mặc định tắt, nhấn nút Nhạc để phát và chuyển bài)
   playlist: [
     {
-      title: "Nguyện Thề Vì Bình Yên",
-      url: "audio/nguyen-the-vi-binh-yen.mp3"
+      title: "Chúng ta là chiến sĩ Công an",
+      url: "audio/chung-ta-la-chien-si-cong-an.mp3"
     },
     {
-      title: "Thịnh Vượng Việt Nam Sáng Ngời",
-      url: "audio/thinh-vuong-viet-nam-sang-ngoi.mp3"
+      title: "Giữ cho cuộc sống bình yên",
+      url: "audio/giu-cho-cuoc-song-binh-yen.mp3"
+    },
+    {
+      title: "Tự hào người chiến sĩ Công an",
+      url: "audio/tu-hao-nguoi-chien-si-cong-an.mp3"
     }
   ],
 
