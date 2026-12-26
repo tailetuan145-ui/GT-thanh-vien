@@ -191,13 +191,17 @@
         <span class="member-index">${member.id}</span>
         <span class="dossier-code">Mã số: SV-0${member.id}</span>
       </div>
-      <div class="member-photo">
-        ${renderMemberPhotoHTML(member)}
+      <div class="dossier-card-body">
+        <div class="member-photo">
+          ${renderMemberPhotoHTML(member)}
+        </div>
+        <div class="dossier-details">
+          <div class="member-rank">${member.rank}</div>
+          <h3 class="member-name">${member.name}</h3>
+          <p class="member-unit">${member.unit}</p>
+          <div class="member-action">Xem hồ sơ →</div>
+        </div>
       </div>
-      <div class="member-rank">${member.rank}</div>
-      <h3 class="member-name">${member.name}</h3>
-      <p class="member-unit">${member.unit}</p>
-      <div class="member-action">Xem hồ sơ chi tiết →</div>
     `;
 
     const open = () => openProfileModal(member);

@@ -2333,17 +2333,78 @@ button {
   font-weight: 500;
 }
 
+.dossier-head {
+  position: relative;
+}
+
+.dossier-stamp-corner {
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: rotate(9deg);
+  border: 2.5px double #8c1a22;
+  border-radius: 5px;
+  padding: 6px 14px;
+  color: #8c1a22;
+  text-align: center;
+  opacity: 0.78;
+  pointer-events: none;
+  background: rgba(245, 232, 198, 0.25);
+}
+
+.dossier-stamp-corner span {
+  display: block;
+  font-family: var(--serif);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.1;
+}
+
+.dossier-stamp-corner small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.28em;
+  margin-top: 2px;
+}
+
+@media (max-width: 900px) {
+  .dossier-stamp-corner {
+    display: none;
+  }
+}
+
 .member-grid {
-  gap: 32px 22px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px 18px;
   padding-top: 14px;
 }
 
 .member-card {
-  background: linear-gradient(160deg, #f6e6bf 0%, #ead29c 55%, #dfbe7e 100%);
-  border: 1.5px solid #9d7942;
-  border-radius: 6px;
-  padding: 16px 12px 18px;
-  box-shadow: 0 14px 28px rgba(18, 7, 3, 0.32), inset 0 1px 0 rgba(255, 250, 235, 0.65);
+  background:
+    radial-gradient(circle at 86% 24%, rgba(138, 98, 42, 0.08) 0 28px, transparent 29px),
+    radial-gradient(circle at 86% 24%, transparent 0 33px, rgba(138, 98, 42, 0.14) 34px 35px, transparent 36px),
+    linear-gradient(160deg, #f7e9c4 0%, #ebd39d 56%, #dec082 100%);
+  border: 1.5px solid #96713d;
+  border-radius: 7px;
+  padding: 16px 10px 14px;
+  box-shadow: 0 14px 28px rgba(18, 7, 3, 0.34), inset 0 1px 0 rgba(255, 250, 235, 0.72);
+  text-align: left;
+}
+
+.dossier-card-body {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 11px;
+  align-items: start;
+  flex-grow: 1;
+}
+
+.dossier-details {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
 }
 
 .member-card::after {
@@ -2367,7 +2428,7 @@ button {
   width: 58px;
   height: 20px;
   border-radius: 4px 4px 3px 3px;
-  background: linear-gradient(180deg, #d7cec1 0%, #9b9080 55%, #6e6356 100%);
+  background: linear-gradient(180deg, #dcd3c6 0%, #a39787 55%, #6e6356 100%);
   border: 1px solid #5a4f42;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.35);
   z-index: 3;
@@ -2408,32 +2469,56 @@ button {
 .dossier-code {
   font-size: 10px;
   font-weight: 600;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
   color: #5a3c1d;
 }
 
 .member-photo {
   border: 2px solid #fff8e8;
-  box-shadow: 0 4px 12px rgba(32, 14, 6, 0.22);
+  box-shadow: 0 4px 12px rgba(32, 14, 6, 0.24);
   border-radius: 3px;
-  margin-bottom: 14px;
+  margin-bottom: 0;
+  aspect-ratio: 3 / 4;
 }
 
 .member-rank {
   color: #7c1c23;
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  margin-bottom: 2px;
 }
 
 .member-name {
   color: #4f0e14;
+  font-size: 1rem;
+  line-height: 1.22;
+  margin: 0 0 6px;
 }
 
 .member-unit {
   color: #473120;
+  font-size: 0.74rem;
+  line-height: 1.42;
+  margin: 0 0 8px;
 }
 
 .member-action {
   color: #6e141c;
   border-top-color: rgba(112, 76, 30, 0.32);
+  padding-top: 8px;
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+}
+
+@media (max-width: 1180px) {
+  .member-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 20px;
+  }
+  .dossier-card-body {
+    grid-template-columns: 116px minmax(0, 1fr);
+    gap: 14px;
+  }
 }
 
 @media (max-width: 620px) {
@@ -2441,7 +2526,25 @@ button {
     display: none;
   }
   .member-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 26px 12px;
+  }
+  .member-card {
+    text-align: center;
+    padding: 14px 8px 14px;
+  }
+  .dossier-card-body {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .member-photo {
+    margin-bottom: 4px;
+  }
+  .member-name {
+    font-size: 0.96rem;
+  }
+  .member-unit {
+    font-size: 0.73rem;
   }
 }
 .music-pill {
