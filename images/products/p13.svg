@@ -53,11 +53,11 @@
       <rect width="488" height="4" rx="2" fill="#5e3a3f"/>
       <rect width="196" height="4" rx="2" fill="url(#gold)"/>
       <circle cx="196" cy="2" r="7" fill="#f5e0ab" stroke="#3a0a13" stroke-width="2"/>
-      <text x="0" y="22" fill="#d8b56d" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="1.5">VIDEO &amp; THUYẾT MINH</text>
-      <text x="488" y="22" text-anchor="end" fill="#e7cda0" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="1.5">HD · AUDIO</text>
+      <text x="0" y="22" fill="#d8b56d" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="1.5">VIDEO &amp; THUYẾT MINH</text>
+      <text x="488" y="22" text-anchor="end" fill="#e7cda0" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="1.5">HD · AUDIO</text>
     </g>
   </g>
   <rect x="220" y="446" width="360" height="44" rx="2" fill="#23080d" stroke="url(#gold)" stroke-width="1"/>
-  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM D · HIỆN VẬT 13</text>
-  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="Georgia,serif" font-size="12" letter-spacing="2">HỆ THỐNG VIDEO VÀ THUYẾT MINH</text>
+  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM D · HIỆN VẬT 13</text>
+  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="12" letter-spacing="2">HỆ THỐNG VIDEO VÀ THUYẾT MINH</text>
 </svg>

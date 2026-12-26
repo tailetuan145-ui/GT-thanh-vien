@@ -35,7 +35,7 @@
     <path d="M22 190 Q60 150 90 175 T158 140 L158 256 L22 256 Z" fill="#3a0a13"/>
     <path d="M22 215 Q75 185 110 205 T158 188 L158 256 L22 256 Z" fill="#c99e4e" opacity="0.32"/>
     <polygon points="90,72 98,96 123,96 103,111 110,135 90,120 70,135 77,111 57,96 82,96" fill="url(#gold)" opacity="0.9"/>
-    <text x="90" y="242" text-anchor="middle" fill="#f0d99e" font-family="Georgia,serif" font-size="11" letter-spacing="3">1951</text>
+    <text x="90" y="242" text-anchor="middle" fill="#f0d99e" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="11" letter-spacing="3">1951</text>
   </g>
   <!-- Center Painting -->
   <g transform="translate(294,88)">
@@ -46,8 +46,8 @@
     <circle cx="106" cy="138" r="46" fill="none" stroke="#f0d99e" stroke-width="0.7" stroke-dasharray="4 4" opacity="0.6"/>
     <polygon points="106,86 119,124 159,124 127,147 139,185 106,162 73,185 85,147 53,124 93,124" fill="url(#gold)"/>
     <line x1="50" y1="226" x2="162" y2="226" stroke="url(#gold)" stroke-width="1"/>
-    <text x="106" y="250" text-anchor="middle" fill="#f3dca4" font-family="Georgia,serif" font-size="19" font-weight="bold" letter-spacing="3">75 NĂM</text>
-    <text x="106" y="270" text-anchor="middle" fill="#d8b56d" font-family="Arial,sans-serif" font-size="8.5" letter-spacing="2.5">1951 – 2026</text>
+    <text x="106" y="250" text-anchor="middle" fill="#f3dca4" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="19" font-weight="bold" letter-spacing="3">75 NĂM</text>
+    <text x="106" y="270" text-anchor="middle" fill="#d8b56d" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="2.5">1951 – 2026</text>
   </g>
   <!-- Right Painting -->
   <g transform="translate(536,108)">
@@ -62,10 +62,10 @@
     </g>
     <circle cx="90" cy="122" r="28" fill="#5b101d" stroke="url(#gold)" stroke-width="2"/>
     <polygon points="90,104 95,117 109,117 98,125 102,138 90,130 78,138 82,125 71,117 85,117" fill="url(#gold)"/>
-    <text x="90" y="242" text-anchor="middle" fill="#f0d99e" font-family="Georgia,serif" font-size="11" letter-spacing="3">2026</text>
+    <text x="90" y="242" text-anchor="middle" fill="#f0d99e" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="11" letter-spacing="3">2026</text>
   </g>
   <!-- Brass Gallery Label -->
   <rect x="260" y="446" width="280" height="44" rx="2" fill="#23080d" stroke="url(#gold)" stroke-width="1"/>
-  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM A · HIỆN VẬT 01</text>
-  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="Georgia,serif" font-size="12" letter-spacing="2">03 TRANH CHỦ ĐỀ</text>
+  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM A · HIỆN VẬT 01</text>
+  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="12" letter-spacing="2">03 TRANH CHỦ ĐỀ</text>
 </svg>

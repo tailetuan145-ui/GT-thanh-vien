@@ -52,7 +52,7 @@
       <circle cx="0" cy="-50" r="36" fill="none" stroke="url(#gold)" stroke-width="1.4"/>
       <path d="M-24,-34 L0,-72 L24,-34 Z" fill="none" stroke="#f0d99e" stroke-width="1" opacity="0.5"/>
       <polygon points="0,-72 6,-56 23,-56 9,-46 14,-30 0,-40 -14,-30 -9,-46 -23,-56 -6,-56" fill="url(#gold)"/>
-      <text x="0" y="42" text-anchor="middle" fill="#5b101d" font-family="Georgia,serif" font-size="15" font-weight="bold" letter-spacing="2">CHIẾN CÔNG</text>
+      <text x="0" y="42" text-anchor="middle" fill="#5b101d" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="15" font-weight="bold" letter-spacing="2">CHIẾN CÔNG</text>
       <line x1="-42" y1="54" x2="42" y2="54" stroke="#c09345" stroke-width="1.2"/>
       <rect x="-56" y="70" width="112" height="5" rx="2" fill="#8b6f50" opacity="0.35"/>
       <rect x="-46" y="84" width="92" height="5" rx="2" fill="#8b6f50" opacity="0.28"/>
@@ -60,6 +60,6 @@
     </g>
   </g>
   <rect x="260" y="446" width="280" height="44" rx="2" fill="#23080d" stroke="url(#gold)" stroke-width="1"/>
-  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM A · HIỆN VẬT 02</text>
-  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="Georgia,serif" font-size="12" letter-spacing="2">BỘ THẺ CHIẾN CÔNG</text>
+  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM A · HIỆN VẬT 02</text>
+  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="12" letter-spacing="2">BỘ THẺ CHIẾN CÔNG</text>
 </svg>

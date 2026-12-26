@@ -23,45 +23,45 @@
     <rect width="672" height="270" rx="4" fill="#3a0a13" stroke="url(#gold)" stroke-width="5"/>
     <rect x="14" y="14" width="644" height="242" fill="url(#panel)"/>
     <rect x="24" y="24" width="624" height="222" fill="none" stroke="#a67c32" stroke-width="1"/>
-    <text x="336" y="56" text-anchor="middle" fill="#5b101d" font-family="Georgia,serif" font-size="16" font-weight="bold" letter-spacing="3.5">DÒNG THỜI GIAN LỊCH SỬ</text>
-    <text x="336" y="74" text-anchor="middle" fill="#9a7230" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3">31/12/1951 – 31/12/2026</text>
+    <text x="336" y="56" text-anchor="middle" fill="#5b101d" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="16" font-weight="bold" letter-spacing="3.5">DÒNG THỜI GIAN LỊCH SỬ</text>
+    <text x="336" y="74" text-anchor="middle" fill="#9a7230" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="3">31/12/1951 – 31/12/2026</text>
     <!-- Horizontal Golden Timeline Rail -->
     <line x1="64" y1="150" x2="608" y2="150" stroke="#5b101d" stroke-width="3"/>
     <line x1="64" y1="150" x2="608" y2="150" stroke="url(#gold)" stroke-width="1.2"/>
     <!-- Milestone Nodes -->
     <g>
       <circle cx="96" cy="150" r="10" fill="#5b101d" stroke="url(#gold)" stroke-width="2.5"/>
-      <text x="96" y="128" text-anchor="middle" fill="#5b101d" font-family="Georgia,serif" font-size="13" font-weight="bold">1951</text>
+      <text x="96" y="128" text-anchor="middle" fill="#5b101d" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="13" font-weight="bold">1951</text>
       <rect x="58" y="172" width="76" height="5" rx="2" fill="#5b101d" opacity="0.45"/>
       <rect x="68" y="184" width="56" height="4" rx="2" fill="#8b6f50" opacity="0.35"/>
     </g>
     <g>
       <circle cx="216" cy="150" r="9" fill="#5b101d" stroke="url(#gold)" stroke-width="2"/>
-      <text x="216" y="128" text-anchor="middle" fill="#5b101d" font-family="Georgia,serif" font-size="13" font-weight="bold">1975</text>
+      <text x="216" y="128" text-anchor="middle" fill="#5b101d" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="13" font-weight="bold">1975</text>
       <rect x="178" y="172" width="76" height="5" rx="2" fill="#5b101d" opacity="0.45"/>
       <rect x="188" y="184" width="56" height="4" rx="2" fill="#8b6f50" opacity="0.35"/>
     </g>
     <g>
       <circle cx="336" cy="150" r="9" fill="#5b101d" stroke="url(#gold)" stroke-width="2"/>
-      <text x="336" y="128" text-anchor="middle" fill="#5b101d" font-family="Georgia,serif" font-size="13" font-weight="bold">1986</text>
+      <text x="336" y="128" text-anchor="middle" fill="#5b101d" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="13" font-weight="bold">1986</text>
       <rect x="298" y="172" width="76" height="5" rx="2" fill="#5b101d" opacity="0.45"/>
       <rect x="308" y="184" width="56" height="4" rx="2" fill="#8b6f50" opacity="0.35"/>
     </g>
     <g>
       <circle cx="456" cy="150" r="9" fill="#5b101d" stroke="url(#gold)" stroke-width="2"/>
-      <text x="456" y="128" text-anchor="middle" fill="#5b101d" font-family="Georgia,serif" font-size="13" font-weight="bold">2004</text>
+      <text x="456" y="128" text-anchor="middle" fill="#5b101d" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="13" font-weight="bold">2004</text>
       <rect x="418" y="172" width="76" height="5" rx="2" fill="#5b101d" opacity="0.45"/>
       <rect x="428" y="184" width="56" height="4" rx="2" fill="#8b6f50" opacity="0.35"/>
     </g>
     <g>
       <circle cx="576" cy="150" r="12" fill="url(#gold)" stroke="#5b101d" stroke-width="2.5"/>
-      <text x="576" y="126" text-anchor="middle" fill="#5b101d" font-family="Georgia,serif" font-size="14" font-weight="bold">2026</text>
+      <text x="576" y="126" text-anchor="middle" fill="#5b101d" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="14" font-weight="bold">2026</text>
       <rect x="538" y="172" width="76" height="5" rx="2" fill="#5b101d" opacity="0.55"/>
       <rect x="548" y="184" width="56" height="4" rx="2" fill="#8b6f50" opacity="0.4"/>
     </g>
-    <text x="336" y="226" text-anchor="middle" fill="#a27732" font-family="Georgia,serif" font-size="11" letter-spacing="3">✦ 75 NĂM XÂY DỰNG · CHIẾN ĐẤU · TRƯỞNG THÀNH ✦</text>
+    <text x="336" y="226" text-anchor="middle" fill="#a27732" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="11" letter-spacing="3">✦ 75 NĂM XÂY DỰNG · CHIẾN ĐẤU · TRƯỞNG THÀNH ✦</text>
   </g>
   <rect x="250" y="446" width="300" height="44" rx="2" fill="#23080d" stroke="url(#gold)" stroke-width="1"/>
-  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM B · HIỆN VẬT 10</text>
-  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="Georgia,serif" font-size="12" letter-spacing="2">KHUNG DÒNG THỜI GIAN</text>
+  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM B · HIỆN VẬT 10</text>
+  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="12" letter-spacing="2">KHUNG DÒNG THỜI GIAN</text>
 </svg>

@@ -34,7 +34,7 @@
     <polygon points="0,24 -44,6 -44,-54 0,-36" fill="#6b1625" stroke="url(#gold)" stroke-width="1.5"/>
     <polygon points="0,24 44,6 44,-54 0,-36" fill="#4a0e19" stroke="url(#gold)" stroke-width="1.5"/>
     <polygon points="0,-36 -44,-54 0,-72 44,-54" fill="url(#gold)"/>
-    <text x="0" y="-108" text-anchor="middle" fill="#f5e0ab" font-family="Georgia,serif" font-size="24" font-weight="bold" letter-spacing="3">75</text>
+    <text x="0" y="-108" text-anchor="middle" fill="#f5e0ab" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="24" font-weight="bold" letter-spacing="3">75</text>
     <!-- Side Display Plinths -->
     <polygon points="-110,40 -140,28 -140,-2 -110,10" fill="#d8b56d" opacity="0.7"/>
     <polygon points="-110,40 -80,28 -80,-2 -110,10" fill="#9d7430" opacity="0.7"/>
@@ -44,6 +44,6 @@
     <polygon points="0,-138 -70,-166 0,-194 70,-166" fill="none" stroke="url(#gold)" stroke-width="1.5" stroke-dasharray="4 3"/>
   </g>
   <rect x="240" y="446" width="320" height="44" rx="2" fill="#23080d" stroke="url(#gold)" stroke-width="1"/>
-  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM B · HIỆN VẬT 09</text>
-  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="Georgia,serif" font-size="12" letter-spacing="2">MÔ HÌNH BẢO TÀNG 75 NĂM</text>
+  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM B · HIỆN VẬT 09</text>
+  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="12" letter-spacing="2">MÔ HÌNH BẢO TÀNG 75 NĂM</text>
 </svg>

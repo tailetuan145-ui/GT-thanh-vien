@@ -38,6 +38,6 @@
     <polygon points="14,6 16,12 22,12 17,16 19,22 14,18 9,22 11,16 6,12 12,12" fill="url(#gold)"/>
   </g>
   <rect x="260" y="446" width="280" height="44" rx="2" fill="#23080d" stroke="url(#gold)" stroke-width="1"/>
-  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM B · HIỆN VẬT 08</text>
-  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="Georgia,serif" font-size="12" letter-spacing="2">MÔ HÌNH NHÂN VẬT</text>
+  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM B · HIỆN VẬT 08</text>
+  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="12" letter-spacing="2">MÔ HÌNH NHÂN VẬT</text>
 </svg>

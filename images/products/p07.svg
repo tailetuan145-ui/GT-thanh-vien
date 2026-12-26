@@ -30,7 +30,7 @@
     <rect x="14" y="14" width="342" height="178" rx="2" fill="url(#board)"/>
     <rect x="24" y="24" width="322" height="158" fill="none" stroke="#a67c32" stroke-width="1"/>
     <rect x="24" y="24" width="322" height="44" fill="#5b101d"/>
-    <text x="185" y="51" text-anchor="middle" fill="#f3dca4" font-family="Georgia,serif" font-size="14" font-weight="bold" letter-spacing="3">BẢNG THÔNG TIN TRƯNG BÀY</text>
+    <text x="185" y="51" text-anchor="middle" fill="#f3dca4" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="14" font-weight="bold" letter-spacing="3">BẢNG THÔNG TIN TRƯNG BÀY</text>
     <g transform="translate(46,90)">
       <rect x="0" y="0" width="84" height="70" fill="#5b101d" opacity="0.14" stroke="#b68b40" stroke-width="1"/>
       <polygon points="42,16 46,27 58,27 48,34 52,45 42,38 32,45 36,34 26,27 38,27" fill="#5b101d"/>
@@ -41,6 +41,6 @@
     </g>
   </g>
   <rect x="260" y="446" width="280" height="44" rx="2" fill="#23080d" stroke="url(#gold)" stroke-width="1"/>
-  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM B · HIỆN VẬT 07</text>
-  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="Georgia,serif" font-size="12" letter-spacing="2">BẢNG ĐỂ SÀN</text>
+  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM B · HIỆN VẬT 07</text>
+  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="12" letter-spacing="2">BẢNG ĐỂ SÀN</text>
 </svg>

@@ -28,15 +28,15 @@
     <circle cx="38" cy="17" r="4.5" fill="#d8b56d" opacity="0.55"/>
     <circle cx="54" cy="17" r="4.5" fill="#d8b56d" opacity="0.35"/>
     <rect x="110" y="9" width="360" height="16" rx="8" fill="#1b0509" stroke="#d8b56d" stroke-width="0.6" opacity="0.8"/>
-    <text x="290" y="20" text-anchor="middle" fill="#e7cda0" font-family="Arial,sans-serif" font-size="8.5" letter-spacing="1.2">bao-tang-75-nam-csdt</text>
+    <text x="290" y="20" text-anchor="middle" fill="#e7cda0" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="1.2">bao-tang-75-nam-csdt</text>
     <!-- Viewport Content -->
     <rect x="12" y="46" width="556" height="272" rx="4" fill="url(#screen)"/>
     <!-- Hero Banner inside viewport -->
     <rect x="24" y="58" width="532" height="118" rx="3" fill="#4f0f1a"/>
-    <text x="290" y="98" text-anchor="middle" fill="#f5e0ab" font-family="Georgia,serif" font-size="22" font-weight="bold" letter-spacing="2.5">BẢO TÀNG SỐ 75 NĂM</text>
-    <text x="290" y="122" text-anchor="middle" fill="#e5cfa0" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3">VĂN PHÒNG CƠ QUAN CẢNH SÁT ĐIỀU TRA</text>
+    <text x="290" y="98" text-anchor="middle" fill="#f5e0ab" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="22" font-weight="bold" letter-spacing="2.5">BẢO TÀNG SỐ 75 NĂM</text>
+    <text x="290" y="122" text-anchor="middle" fill="#e5cfa0" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="3">VĂN PHÒNG CƠ QUAN CẢNH SÁT ĐIỀU TRA</text>
     <rect x="225" y="138" width="130" height="22" rx="3" fill="url(#gold)"/>
-    <text x="290" y="153" text-anchor="middle" fill="#3a0a13" font-family="Arial,sans-serif" font-size="8.5" font-weight="bold" letter-spacing="1.5">KHÁM PHÁ</text>
+    <text x="290" y="153" text-anchor="middle" fill="#3a0a13" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" letter-spacing="1.5">KHÁM PHÁ</text>
     <!-- Gallery Cards Row inside viewport -->
     <g transform="translate(24,192)">
       <rect width="166" height="110" rx="3" fill="#f3e6ca" stroke="#c99e4e" stroke-width="1"/>
@@ -59,6 +59,6 @@
     </g>
   </g>
   <rect x="240" y="446" width="320" height="44" rx="2" fill="#23080d" stroke="url(#gold)" stroke-width="1.2"/>
-  <text x="400" y="465" text-anchor="middle" fill="#f5e0ab" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM C · HIỆN VẬT 12 · TRỰC TUYẾN</text>
-  <text x="400" y="481" text-anchor="middle" fill="#fff0cc" font-family="Georgia,serif" font-size="12" letter-spacing="2">WEBSITE BẢO TÀNG</text>
+  <text x="400" y="465" text-anchor="middle" fill="#f5e0ab" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM C · HIỆN VẬT 12 · TRỰC TUYẾN</text>
+  <text x="400" y="481" text-anchor="middle" fill="#fff0cc" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="12" letter-spacing="2">WEBSITE BẢO TÀNG</text>
 </svg>

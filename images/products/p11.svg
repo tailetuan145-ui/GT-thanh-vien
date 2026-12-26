@@ -31,8 +31,8 @@
     <ellipse rx="196" ry="52" fill="none" stroke="url(#gold)" stroke-width="1.5" transform="rotate(-14)" opacity="0.72"/>
     <!-- Center Emblem Text -->
     <circle r="60" fill="#4e0f1a" stroke="url(#gold)" stroke-width="2"/>
-    <text y="-6" text-anchor="middle" fill="#fff4dc" font-family="Georgia,serif" font-size="38" font-weight="bold" letter-spacing="4">VR</text>
-    <text y="20" text-anchor="middle" fill="#f0d99e" font-family="Arial,sans-serif" font-size="11" letter-spacing="4">360° TOUR</text>
+    <text y="-6" text-anchor="middle" fill="#fff4dc" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="38" font-weight="bold" letter-spacing="4">VR</text>
+    <text y="20" text-anchor="middle" fill="#f0d99e" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="11" letter-spacing="4">360° TOUR</text>
     <!-- Live Orbit Nodes -->
     <circle cx="-186" cy="46" r="5" fill="#f5e0ab"/>
     <circle cx="176" cy="-42" r="5" fill="#f5e0ab"/>
@@ -46,6 +46,6 @@
     <path d="M744,374 L744,414 L704,414"/>
   </g>
   <rect x="230" y="446" width="340" height="44" rx="2" fill="#23080d" stroke="url(#gold)" stroke-width="1.2"/>
-  <text x="400" y="465" text-anchor="middle" fill="#f5e0ab" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM C · HIỆN VẬT 11 · TRỰC TUYẾN</text>
-  <text x="400" y="481" text-anchor="middle" fill="#fff0cc" font-family="Georgia,serif" font-size="12" letter-spacing="2">BẢO TÀNG THỰC TẾ ẢO VR</text>
+  <text x="400" y="465" text-anchor="middle" fill="#f5e0ab" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM C · HIỆN VẬT 11 · TRỰC TUYẾN</text>
+  <text x="400" y="481" text-anchor="middle" fill="#fff0cc" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="12" letter-spacing="2">BẢO TÀNG THỰC TẾ ẢO VR</text>
 </svg>

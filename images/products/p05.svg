@@ -30,21 +30,21 @@
     <!-- Banner Canvas -->
     <rect x="0" y="10" width="180" height="330" fill="url(#banner)" stroke="url(#gold)" stroke-width="1.5"/>
     <rect x="10" y="20" width="160" height="310" fill="none" stroke="#f0d99e" stroke-width="0.8" opacity="0.55"/>
-    <text x="90" y="54" text-anchor="middle" fill="#f0d99e" font-family="Arial,sans-serif" font-size="8.5" letter-spacing="3">TRƯNG BÀY 01</text>
+    <text x="90" y="54" text-anchor="middle" fill="#f0d99e" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="3">TRƯNG BÀY 01</text>
     <circle cx="90" cy="116" r="34" fill="none" stroke="url(#gold)" stroke-width="1.3"/>
     <polygon points="90,94 96,110 113,110 99,120 104,136 90,126 76,136 81,120 67,110 84,110" fill="url(#gold)"/>
-    <text x="90" y="182" text-anchor="middle" fill="#fff4dc" font-family="Georgia,serif" font-size="22" font-weight="bold" letter-spacing="2">75 NĂM</text>
+    <text x="90" y="182" text-anchor="middle" fill="#fff4dc" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="22" font-weight="bold" letter-spacing="2">75 NĂM</text>
     <line x1="42" y1="196" x2="138" y2="196" stroke="url(#gold)" stroke-width="1"/>
     <rect x="34" y="216" width="112" height="5" rx="2" fill="#f0d99e" opacity="0.45"/>
     <rect x="46" y="230" width="88" height="4" rx="2" fill="#f0d99e" opacity="0.32"/>
     <rect x="54" y="244" width="72" height="4" rx="2" fill="#f0d99e" opacity="0.25"/>
     <rect x="28" y="276" width="124" height="34" fill="#fbf5e9" opacity="0.1"/>
-    <text x="90" y="297" text-anchor="middle" fill="#f0d99e" font-family="Georgia,serif" font-size="11" letter-spacing="2">1951 – 2026</text>
+    <text x="90" y="297" text-anchor="middle" fill="#f0d99e" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="11" letter-spacing="2">1951 – 2026</text>
     <!-- Metal Roll-up Base -->
     <rect x="-14" y="340" width="208" height="16" rx="4" fill="#c7b89c"/>
     <rect x="-20" y="352" width="220" height="6" rx="2" fill="#6b5d47"/>
   </g>
   <rect x="260" y="446" width="280" height="44" rx="2" fill="#23080d" stroke="url(#gold)" stroke-width="1"/>
-  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM B · HIỆN VẬT 05</text>
-  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="Georgia,serif" font-size="12" letter-spacing="2">STANDEE 1</text>
+  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="'Segoe UI', 'Noto Sans', Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM B · HIỆN VẬT 05</text>
+  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="'Times New Roman', 'Noto Serif', Times, serif" font-size="12" letter-spacing="2">STANDEE 1</text>
 </svg>
