@@ -186,8 +186,12 @@
     card.setAttribute("aria-label", `Xem hồ sơ ${member.fullName}`);
 
     card.innerHTML = `
-      <div class="member-photo">
+      <div class="dossier-clip" aria-hidden="true"></div>
+      <div class="dossier-top-row">
         <span class="member-index">${member.id}</span>
+        <span class="dossier-code">Mã số: SV-0${member.id}</span>
+      </div>
+      <div class="member-photo">
         ${renderMemberPhotoHTML(member)}
       </div>
       <div class="member-rank">${member.rank}</div>

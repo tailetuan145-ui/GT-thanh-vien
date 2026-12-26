@@ -2061,8 +2061,389 @@ button {
 }
 
 /* ============================================================================
-   TRÌNH ĐIỀU KHIỂN NHẠC NỀN THU GỌN (Kèm thanh chỉnh âm lượng)
+   MẪU MỚI: XANH LỤC SEN HỒNG (INTRO) · KEM SEN TRẮNG (HERO) · HỒ SƠ KẸP GHIM
    ============================================================================ */
+
+/* --- PHẦN 1: INTRO (Xanh lục đậm + Sen hồng) --- */
+.intro-overlay {
+  background:
+    radial-gradient(ellipse at 50% 42%, rgba(9, 54, 34, 0.25) 0%, rgba(3, 24, 15, 0.55) 100%),
+    url('../images/bg-intro-lotus.jpg') center / cover no-repeat,
+    #062719;
+}
+
+.intro-title {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: clamp(2.35rem, 6.2vw, 4.1rem);
+  letter-spacing: -0.01em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(180deg, #ffe666 0%, #f7c71c 60%, #e0a70f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 6px 18px rgba(0, 18, 10, 0.55));
+}
+
+.intro-title-star {
+  color: #ffd83d;
+  -webkit-text-fill-color: #ffd83d;
+  font-size: 0.96em;
+  line-height: 1;
+}
+
+.intro-motto {
+  font-family: var(--sans);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: #f6f8f5;
+  text-transform: uppercase;
+  font-size: clamp(0.88rem, 1.85vw, 1.12rem);
+}
+
+.intro-date-pill {
+  display: inline-block !important;
+  margin-top: 10px !important;
+  padding: 6px 18px;
+  border-radius: 999px;
+  background: #f4f2eb;
+  color: #144922 !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.1em !important;
+  box-shadow: 0 6px 18px rgba(0, 20, 12, 0.35);
+}
+
+.archive-envelope {
+  filter: drop-shadow(0 0 28px rgba(255, 224, 150, 0.24)) drop-shadow(0 20px 28px rgba(0, 18, 10, 0.55));
+}
+
+#enterSiteBtn {
+  border-radius: 999px;
+  background: rgba(7, 45, 28, 0.92);
+  border: 2px solid #f7c928;
+  color: #fff6d2;
+  padding: 13px 34px;
+  box-shadow: 0 0 20px rgba(247, 201, 40, 0.24), 0 12px 26px rgba(0, 16, 9, 0.45);
+}
+
+#enterSiteBtn:hover {
+  background: #0f5633;
+  border-color: #ffe36b;
+  color: #ffffff;
+}
+
+/* --- HEADER SÁNG KEM – XANH LÁ (khớp Hero sen trắng) --- */
+.site-header {
+  background: rgba(250, 246, 236, 0.94);
+  border-bottom: 1px solid rgba(21, 73, 31, 0.16);
+}
+
+.site-header.scrolled {
+  background: rgba(250, 246, 236, 0.98);
+  border-bottom-color: rgba(21, 73, 31, 0.28);
+  box-shadow: 0 8px 24px rgba(18, 45, 22, 0.1);
+}
+
+.brand-star {
+  background: #8e141f;
+  border-color: #d4af64;
+  color: #ffe066;
+}
+
+.brand-text strong {
+  color: #16481f;
+}
+
+.brand-text small {
+  color: #546e4c;
+}
+
+.nav-link {
+  color: #1d4a26;
+  font-weight: 600;
+}
+
+.nav-link::after {
+  background: #16481f;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #0e3315;
+}
+
+.sound-btn {
+  background: #ffffff;
+  border-color: rgba(21, 73, 31, 0.35);
+  color: #16481f;
+}
+
+.sound-btn:hover,
+.sound-btn.on {
+  background: #16481f;
+  border-color: #16481f;
+  color: #f8f3e4;
+}
+
+.mobile-menu-btn {
+  background: #ffffff;
+  border-color: rgba(21, 73, 31, 0.35);
+  color: #16481f;
+}
+
+.mobile-drawer {
+  background: rgba(250, 246, 236, 0.98);
+  border-bottom-color: rgba(21, 73, 31, 0.2);
+}
+
+.mobile-drawer a {
+  color: #16481f;
+  border-bottom-color: rgba(21, 73, 31, 0.12);
+}
+
+/* --- HERO SÁNG (Kem giấy màu nước + Sen trắng + Trống Đồng) --- */
+.hero {
+  background:
+    url('../images/bg-hero-white-lotus.jpg') center / cover no-repeat,
+    #f7f3e6;
+  color: #174420;
+}
+
+.hero-badge {
+  background: #164c22;
+  border-color: #164c22;
+  color: #fff6df;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(22, 76, 34, 0.18);
+}
+
+.hero-title {
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  color: #15491f;
+  filter: none;
+  text-shadow: 0 2px 0 rgba(255, 255, 255, 0.65);
+}
+
+.hero-ornament {
+  color: #15491f;
+}
+
+.hero-ornament::before,
+.hero-ornament::after {
+  background: linear-gradient(90deg, transparent, rgba(21, 73, 31, 0.45));
+}
+
+.hero-ornament::after {
+  background: linear-gradient(90deg, rgba(21, 73, 31, 0.45), transparent);
+}
+
+.hero-subtitle {
+  font-family: var(--sans);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: #1d4a26;
+}
+
+.hero-desc {
+  color: #364d38;
+}
+
+.hero-dates {
+  display: inline-block;
+  padding: 5px 22px;
+  border-radius: 999px;
+  background: rgba(143, 178, 128, 0.25);
+  color: #16481f;
+}
+
+.hero .btn-gold {
+  background: #164c22;
+  border-color: #164c22;
+  color: #fff8e8;
+  box-shadow: 0 10px 22px rgba(22, 76, 34, 0.22);
+}
+
+.hero .btn-gold:hover {
+  background: #1e622d;
+  border-color: #1e622d;
+}
+
+.hero .btn-outline-gold {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(22, 76, 34, 0.55);
+  color: #164c22;
+}
+
+.hero .btn-outline-gold:hover {
+  background: #164c22;
+  color: #fff8e8;
+}
+
+.hero-metrics {
+  border-top-color: rgba(22, 76, 34, 0.2);
+}
+
+.metric-item strong {
+  color: #15491f;
+}
+
+.metric-item span {
+  color: #39503b;
+  font-weight: 600;
+}
+
+/* --- PHẦN 3: HỒ SƠ THÀNH VIÊN KẸP GHIM CỔ ĐIỂN --- */
+.members-section {
+  background:
+    linear-gradient(180deg, rgba(28, 13, 8, 0.34) 0%, rgba(28, 13, 8, 0.16) 50%, rgba(28, 13, 8, 0.34) 100%),
+    url('../images/bg-members-dossier.jpg') center / cover no-repeat,
+    #2a150f;
+  border-top: 1px solid rgba(212, 175, 100, 0.42);
+  border-bottom: 1px solid rgba(212, 175, 100, 0.42);
+}
+
+.dossier-head .section-kicker {
+  color: #6b151e;
+}
+
+.dossier-title-stamp {
+  display: inline-block;
+  margin: 4px auto 14px;
+  padding: 10px 28px;
+  border: 2px dashed rgba(132, 24, 34, 0.65);
+  border-radius: 6px;
+  background: rgba(255, 248, 232, 0.45);
+}
+
+.dossier-title-stamp .section-title {
+  margin: 0;
+  color: #6e141c;
+  font-size: clamp(1.6rem, 3.6vw, 2.55rem);
+}
+
+.dossier-head .section-lead {
+  color: #3f2419;
+  font-weight: 500;
+}
+
+.member-grid {
+  gap: 32px 22px;
+  padding-top: 14px;
+}
+
+.member-card {
+  background: linear-gradient(160deg, #f6e6bf 0%, #ead29c 55%, #dfbe7e 100%);
+  border: 1.5px solid #9d7942;
+  border-radius: 6px;
+  padding: 16px 12px 18px;
+  box-shadow: 0 14px 28px rgba(18, 7, 3, 0.32), inset 0 1px 0 rgba(255, 250, 235, 0.65);
+}
+
+.member-card::after {
+  inset: 5px;
+  border: 1px solid rgba(112, 76, 30, 0.22);
+  border-radius: 3px;
+}
+
+.member-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 22px 42px rgba(18, 7, 3, 0.44);
+  border-color: #6e141c;
+}
+
+/* Kẹp ghim kim loại trên đầu thẻ hồ sơ */
+.dossier-clip {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 58px;
+  height: 20px;
+  border-radius: 4px 4px 3px 3px;
+  background: linear-gradient(180deg, #d7cec1 0%, #9b9080 55%, #6e6356 100%);
+  border: 1px solid #5a4f42;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.35);
+  z-index: 3;
+}
+
+.dossier-clip::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 4px;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 6px;
+  border-radius: 99px;
+  background: #4e4438;
+}
+
+.dossier-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  position: relative;
+  z-index: 2;
+}
+
+.dossier-top-row .member-index {
+  position: static;
+  background: #8c1a22;
+  border: 1px solid #5b0f16;
+  color: #fff3d6;
+  font-weight: 700;
+  border-radius: 3px;
+  padding: 2px 9px;
+  font-size: 11px;
+}
+
+.dossier-code {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #5a3c1d;
+}
+
+.member-photo {
+  border: 2px solid #fff8e8;
+  box-shadow: 0 4px 12px rgba(32, 14, 6, 0.22);
+  border-radius: 3px;
+  margin-bottom: 14px;
+}
+
+.member-rank {
+  color: #7c1c23;
+}
+
+.member-name {
+  color: #4f0e14;
+}
+
+.member-unit {
+  color: #473120;
+}
+
+.member-action {
+  color: #6e141c;
+  border-top-color: rgba(112, 76, 30, 0.32);
+}
+
+@media (max-width: 620px) {
+  .dossier-code {
+    display: none;
+  }
+  .member-grid {
+    gap: 26px 12px;
+  }
+}
 .music-pill {
   position: fixed;
   left: 22px;
