@@ -153,6 +153,12 @@
   const profileModalName = document.getElementById("profileModalName");
   const profileModalRank = document.getElementById("profileModalRank");
   const profileModalUnit = document.getElementById("profileModalUnit");
+  const profileDobRow = document.getElementById("profileDobRow");
+  const profileModalDob = document.getElementById("profileModalDob");
+  const profilePhoneRow = document.getElementById("profilePhoneRow");
+  const profileModalPhone = document.getElementById("profileModalPhone");
+  const profileEmailRow = document.getElementById("profileEmailRow");
+  const profileModalEmail = document.getElementById("profileModalEmail");
 
   function getInitials(name) {
     const parts = name.trim().split(/\s+/);
@@ -208,6 +214,35 @@
     profileModalName.textContent = member.fullName;
     profileModalRank.textContent = member.rank;
     profileModalUnit.textContent = member.unit;
+
+    if (profileDobRow && profileModalDob) {
+      if (member.dob) {
+        profileModalDob.textContent = member.dob;
+        profileDobRow.style.display = "";
+      } else {
+        profileDobRow.style.display = "none";
+      }
+    }
+
+    if (profilePhoneRow && profileModalPhone) {
+      if (member.phone) {
+        profileModalPhone.textContent = member.phone;
+        profileModalPhone.href = `tel:${member.phone.replace(/\s+/g, "")}`;
+        profilePhoneRow.style.display = "";
+      } else {
+        profilePhoneRow.style.display = "none";
+      }
+    }
+
+    if (profileEmailRow && profileModalEmail) {
+      if (member.email) {
+        profileModalEmail.textContent = member.email;
+        profileModalEmail.href = `mailto:${member.email}`;
+        profileEmailRow.style.display = "";
+      } else {
+        profileEmailRow.style.display = "none";
+      }
+    }
 
     profileModal.classList.add("show");
     profileModal.setAttribute("aria-hidden", "false");
