@@ -2299,14 +2299,22 @@ button {
   font-weight: 600;
 }
 
-/* --- PHẦN 3: HỒ SƠ THÀNH VIÊN KẸP GHIM CỔ ĐIỂN --- */
+/* --- PHẦN 3: HỒ SƠ THÀNH VIÊN (Sử dụng background tùy chỉnh 1920x1280) --- */
 .members-section {
   background:
-    linear-gradient(180deg, rgba(28, 13, 8, 0.34) 0%, rgba(28, 13, 8, 0.16) 50%, rgba(28, 13, 8, 0.34) 100%),
-    url('../images/bg-members-dossier.jpg') center / cover no-repeat,
+    url('../images/bg-members-dossier-custom.jpg') center top / cover no-repeat,
     #2a150f;
+  padding: clamp(130px, 13.5vw, 225px) clamp(24px, 11vw, 180px) clamp(90px, 10vw, 165px);
   border-top: 1px solid rgba(212, 175, 100, 0.42);
   border-bottom: 1px solid rgba(212, 175, 100, 0.42);
+}
+
+.members-section .section-inner {
+  max-width: 1120px;
+}
+
+.dossier-head {
+  margin-bottom: 34px;
 }
 
 .dossier-head .section-kicker {
@@ -2315,8 +2323,8 @@ button {
 
 .dossier-title-stamp {
   display: inline-block;
-  margin: 4px auto 14px;
-  padding: 10px 28px;
+  margin: 4px auto 12px;
+  padding: 8px 26px;
   border: 2px dashed rgba(132, 24, 34, 0.65);
   border-radius: 6px;
   background: rgba(255, 248, 232, 0.45);
@@ -2325,12 +2333,13 @@ button {
 .dossier-title-stamp .section-title {
   margin: 0;
   color: #6e141c;
-  font-size: clamp(1.6rem, 3.6vw, 2.55rem);
+  font-size: clamp(1.45rem, 3.2vw, 2.3rem);
 }
 
 .dossier-head .section-lead {
   color: #3f2419;
   font-weight: 500;
+  font-size: 0.94rem;
 }
 
 .dossier-head {
@@ -2376,35 +2385,27 @@ button {
 
 .member-grid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 32px 18px;
-  padding-top: 14px;
+  gap: 30px 20px;
+  padding-top: 12px;
 }
 
 .member-card {
   background:
-    radial-gradient(circle at 86% 24%, rgba(138, 98, 42, 0.08) 0 28px, transparent 29px),
-    radial-gradient(circle at 86% 24%, transparent 0 33px, rgba(138, 98, 42, 0.14) 34px 35px, transparent 36px),
     linear-gradient(160deg, #f7e9c4 0%, #ebd39d 56%, #dec082 100%);
   border: 1.5px solid #96713d;
   border-radius: 7px;
-  padding: 16px 10px 14px;
-  box-shadow: 0 14px 28px rgba(18, 7, 3, 0.34), inset 0 1px 0 rgba(255, 250, 235, 0.72);
-  text-align: left;
-}
-
-.dossier-card-body {
-  display: grid;
-  grid-template-columns: 96px minmax(0, 1fr);
-  gap: 11px;
-  align-items: start;
-  flex-grow: 1;
+  padding: 14px 10px 14px;
+  box-shadow: 0 12px 24px rgba(18, 7, 3, 0.3), inset 0 1px 0 rgba(255, 250, 235, 0.72);
+  text-align: center;
 }
 
 .dossier-details {
   display: flex;
   flex-direction: column;
-  height: 100%;
-  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  padding-top: 10px;
+  flex-grow: 1;
 }
 
 .member-card::after {
@@ -2449,8 +2450,8 @@ button {
 .dossier-top-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  margin-bottom: 10px;
+  justify-content: flex-start;
+  margin-bottom: 8px;
   position: relative;
   z-index: 2;
 }
@@ -2466,13 +2467,6 @@ button {
   font-size: 11px;
 }
 
-.dossier-code {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  color: #5a3c1d;
-}
-
 .member-photo {
   border: 2px solid #fff8e8;
   box-shadow: 0 4px 12px rgba(32, 14, 6, 0.24);
@@ -2483,68 +2477,43 @@ button {
 
 .member-rank {
   color: #7c1c23;
-  font-size: 9.5px;
-  letter-spacing: 0.14em;
-  margin-bottom: 2px;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  margin-bottom: 3px;
 }
 
 .member-name {
   color: #4f0e14;
-  font-size: 1rem;
-  line-height: 1.22;
-  margin: 0 0 6px;
+  font-size: 1.06rem;
+  line-height: 1.24;
+  margin: 0;
 }
 
-.member-unit {
-  color: #473120;
-  font-size: 0.74rem;
-  line-height: 1.42;
-  margin: 0 0 8px;
-}
-
-.member-action {
-  color: #6e141c;
-  border-top-color: rgba(112, 76, 30, 0.32);
-  padding-top: 8px;
-  font-size: 9.5px;
-  letter-spacing: 0.12em;
-}
-
-@media (max-width: 1180px) {
+@media (max-width: 1080px) {
+  .members-section {
+    padding: 130px 36px 90px;
+  }
   .member-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 30px 20px;
-  }
-  .dossier-card-body {
-    grid-template-columns: 116px minmax(0, 1fr);
-    gap: 14px;
+    gap: 28px 18px;
   }
 }
 
 @media (max-width: 620px) {
-  .dossier-code {
-    display: none;
+  .members-section {
+    padding: 96px 14px 68px;
+    background-size: cover;
+    background-position: center top;
   }
   .member-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 26px 12px;
+    gap: 24px 12px;
   }
   .member-card {
-    text-align: center;
-    padding: 14px 8px 14px;
-  }
-  .dossier-card-body {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
-  .member-photo {
-    margin-bottom: 4px;
+    padding: 12px 8px 12px;
   }
   .member-name {
     font-size: 0.96rem;
-  }
-  .member-unit {
-    font-size: 0.73rem;
   }
 }
 .music-pill {
