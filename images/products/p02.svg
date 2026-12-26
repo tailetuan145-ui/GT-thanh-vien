@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#4e0f1a"/>
+      <stop offset="65%" stop-color="#27070d"/>
+      <stop offset="100%" stop-color="#140407"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e2b0"/>
+      <stop offset="50%" stop-color="#c99e4e"/>
+      <stop offset="100%" stop-color="#876123"/>
+    </linearGradient>
+    <linearGradient id="cardLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff8ea"/>
+      <stop offset="100%" stop-color="#e5d1a9"/>
+    </linearGradient>
+    <linearGradient id="cardDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6e1625"/>
+      <stop offset="100%" stop-color="#360911"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#bg)"/>
+  <rect x="18" y="18" width="764" height="504" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.4"/>
+  <!-- Fanned Deck of Merit Cards -->
+  <g transform="translate(400,255)">
+    <!-- Back Left Card -->
+    <g transform="rotate(-22) translate(-120,-20)">
+      <rect x="-82" y="-120" width="164" height="240" rx="8" fill="#120306" opacity="0.45" transform="translate(6,8)"/>
+      <rect x="-82" y="-120" width="164" height="240" rx="8" fill="url(#cardDark)" stroke="url(#gold)" stroke-width="2"/>
+      <rect x="-70" y="-108" width="140" height="216" rx="4" fill="none" stroke="#e5c682" stroke-width="0.8" opacity="0.6"/>
+      <line x1="-44" y1="54" x2="44" y2="54" stroke="#d8b56d" stroke-width="1" opacity="0.5"/>
+      <line x1="-30" y1="70" x2="30" y2="70" stroke="#d8b56d" stroke-width="1" opacity="0.35"/>
+      <circle cx="0" cy="-22" r="28" fill="none" stroke="url(#gold)" stroke-width="1.2"/>
+      <polygon points="0,-40 5,-27 19,-27 8,-19 12,-6 0,-14 -12,-6 -8,-19 -19,-27 -5,-27" fill="url(#gold)"/>
+    </g>
+    <!-- Back Right Card -->
+    <g transform="rotate(22) translate(120,-20)">
+      <rect x="-82" y="-120" width="164" height="240" rx="8" fill="#120306" opacity="0.45" transform="translate(6,8)"/>
+      <rect x="-82" y="-120" width="164" height="240" rx="8" fill="url(#cardLight)" stroke="url(#gold)" stroke-width="2"/>
+      <rect x="-70" y="-108" width="140" height="216" rx="4" fill="none" stroke="#b88c42" stroke-width="0.8" opacity="0.6"/>
+      <rect x="-50" y="-82" width="100" height="104" fill="#5b101d" opacity="0.14"/>
+      <line x1="-44" y1="46" x2="44" y2="46" stroke="#8a6225" stroke-width="1.5" opacity="0.6"/>
+      <line x1="-34" y1="64" x2="34" y2="64" stroke="#8a6225" stroke-width="1" opacity="0.45"/>
+      <line x1="-22" y1="80" x2="22" y2="80" stroke="#8a6225" stroke-width="1" opacity="0.35"/>
+    </g>
+    <!-- Front Center Hero Card -->
+    <g transform="translate(0,-16)">
+      <rect x="-94" y="-138" width="188" height="276" rx="10" fill="#0d0204" opacity="0.65" transform="translate(0,14)"/>
+      <rect x="-94" y="-138" width="188" height="276" rx="10" fill="url(#cardLight)" stroke="url(#gold)" stroke-width="3"/>
+      <rect x="-82" y="-126" width="164" height="252" rx="5" fill="none" stroke="#a67c32" stroke-width="1"/>
+      <rect x="-70" y="-114" width="140" height="128" fill="url(#cardDark)"/>
+      <circle cx="0" cy="-50" r="36" fill="none" stroke="url(#gold)" stroke-width="1.4"/>
+      <path d="M-24,-34 L0,-72 L24,-34 Z" fill="none" stroke="#f0d99e" stroke-width="1" opacity="0.5"/>
+      <polygon points="0,-72 6,-56 23,-56 9,-46 14,-30 0,-40 -14,-30 -9,-46 -23,-56 -6,-56" fill="url(#gold)"/>
+      <text x="0" y="42" text-anchor="middle" fill="#5b101d" font-family="Georgia,serif" font-size="15" font-weight="bold" letter-spacing="2">CHIẾN CÔNG</text>
+      <line x1="-42" y1="54" x2="42" y2="54" stroke="#c09345" stroke-width="1.2"/>
+      <rect x="-56" y="70" width="112" height="5" rx="2" fill="#8b6f50" opacity="0.35"/>
+      <rect x="-46" y="84" width="92" height="5" rx="2" fill="#8b6f50" opacity="0.28"/>
+      <rect x="-32" y="98" width="64" height="5" rx="2" fill="#8b6f50" opacity="0.22"/>
+    </g>
+  </g>
+  <rect x="260" y="446" width="280" height="44" rx="2" fill="#23080d" stroke="url(#gold)" stroke-width="1"/>
+  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM A · HIỆN VẬT 02</text>
+  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="Georgia,serif" font-size="12" letter-spacing="2">BỘ THẺ CHIẾN CÔNG</text>
+</svg>

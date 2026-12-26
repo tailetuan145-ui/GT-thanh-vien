@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#5c1421"/>
+      <stop offset="65%" stop-color="#29080e"/>
+      <stop offset="100%" stop-color="#120306"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5e0ab"/>
+      <stop offset="50%" stop-color="#c99e4e"/>
+      <stop offset="100%" stop-color="#876123"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="40%" r="48%">
+      <stop offset="0%" stop-color="#f4d898" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f4d898" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#bg)"/>
+  <circle cx="400" cy="220" r="190" fill="url(#halo)"/>
+  <rect x="18" y="18" width="764" height="504" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.4"/>
+  <!-- Display Pedestal -->
+  <ellipse cx="400" cy="404" rx="132" ry="18" fill="#090103" opacity="0.6"/>
+  <path d="M298,356 L502,356 L516,404 L284,404 Z" fill="#2c0c12" stroke="url(#gold)" stroke-width="1.5"/>
+  <ellipse cx="400" cy="356" rx="102" ry="14" fill="#4f1620" stroke="url(#gold)" stroke-width="1.5"/>
+  <!-- Architectural Scale Figure Silhouette on Standee/Model Base -->
+  <g transform="translate(400,224)">
+    <!-- Acrylic Stand Outline -->
+    <path d="M-74,132 L-74,-120 Q-74,-146 0,-146 Q74,-146 74,-120 L74,132 Z" fill="#f5e0ab" opacity="0.08" stroke="url(#gold)" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <!-- Dignified Minimal Figure Silhouette -->
+    <circle cx="0" cy="-78" r="26" fill="#d8b56d" opacity="0.26" stroke="url(#gold)" stroke-width="1.5"/>
+    <path d="M-46,120 L-36,-18 Q-34,-42 0,-42 Q34,-42 36,-18 L46,120 Z" fill="#3a0a13" stroke="url(#gold)" stroke-width="1.8"/>
+    <path d="M-12,-42 L0,-14 L12,-42" fill="none" stroke="url(#gold)" stroke-width="1.6"/>
+    <line x1="0" y1="-14" x2="0" y2="112" stroke="url(#gold)" stroke-width="1" opacity="0.65"/>
+    <!-- Shoulder Accent Bars -->
+    <rect x="-32" y="-32" width="16" height="6" rx="2" fill="url(#gold)" opacity="0.8"/>
+    <rect x="16" y="-32" width="16" height="6" rx="2" fill="url(#gold)" opacity="0.8"/>
+    <!-- Small Star Pin -->
+    <polygon points="14,6 16,12 22,12 17,16 19,22 14,18 9,22 11,16 6,12 12,12" fill="url(#gold)"/>
+  </g>
+  <rect x="260" y="446" width="280" height="44" rx="2" fill="#23080d" stroke="url(#gold)" stroke-width="1"/>
+  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM B · HIỆN VẬT 08</text>
+  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="Georgia,serif" font-size="12" letter-spacing="2">MÔ HÌNH NHÂN VẬT</text>
+</svg>

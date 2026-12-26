@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#5b101d">
+  <title>Nhóm Sao Vàng — 75 năm Văn phòng Cơ quan Cảnh sát điều tra (1951 – 2026)</title>
+  <meta name="description" content="Không gian triển lãm số giới thiệu Nhóm Sao Vàng và hệ thống 13 sản phẩm dự thi Cuộc thi tìm hiểu 75 năm Ngày truyền thống Văn phòng Cơ quan Cảnh sát điều tra (31/12/1951 – 31/12/2026).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="locked">
+  <!-- Ánh sáng hạt vàng tinh tế -->
+  <canvas id="goldCanvas" aria-hidden="true"></canvas>
+
+  <!-- PHẦN 1. TRANG CHÀO MỪNG (Hiệu ứng mở hồ sơ / phong bì lịch sử) -->
+  <div class="intro-overlay" id="introOverlay" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+    <div class="intro-stage">
+      <div class="intro-eyebrow">Hồ sơ triển lãm số · 75 năm truyền thống</div>
+      <h1 class="intro-title" id="introTitle">NHÓM SAO VÀNG</h1>
+      <p class="intro-motto">TỰ HÀO TRUYỀN THỐNG – VỮNG BƯỚC TƯƠNG LAI</p>
+      <p class="intro-event">
+        Cuộc thi tìm hiểu 75 năm Ngày truyền thống Văn phòng Cơ quan Cảnh sát điều tra
+        <span>(31/12/1951 – 31/12/2026)</span>
+      </p>
+
+      <div class="archive-envelope" id="archiveEnvelope" role="button" tabindex="0" aria-label="Mở hồ sơ lưu trữ lịch sử">
+        <div class="env-back"></div>
+        <div class="env-dossier">
+          <div class="dossier-star">★</div>
+          <strong>75 NĂM</strong>
+          <span>Văn phòng Cơ quan CSĐT</span>
+        </div>
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+        <div class="env-seal" aria-hidden="true">★</div>
+      </div>
+
+      <button type="button" class="btn-gold" id="enterSiteBtn">
+        <span>Khám phá hành trình</span>
+        <span aria-hidden="true">→</span>
+      </button>
+      <div class="intro-hint">Chạm vào phong bì hoặc nhấn nút để mở không gian triển lãm</div>
+    </div>
+  </div>
+
+  <!-- Màn lụa đỏ đô tách đôi sau khi mở hồ sơ -->
+  <div class="silk-curtain left" id="curtainLeft" aria-hidden="true"></div>
+  <div class="silk-curtain right" id="curtainRight" aria-hidden="true"></div>
+
+  <!-- NỘI DUNG WEBSITE CHÍNH -->
+  <div class="site-main" id="siteMain">
+    <!-- Thanh menu điều hướng cố định -->
+    <header class="site-header" id="siteHeader">
+      <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+      <a href="#top" class="brand-link" aria-label="Về đầu trang Nhóm Sao Vàng">
+        <span class="brand-star" aria-hidden="true">★</span>
+        <span class="brand-text">
+          <strong>NHÓM SAO VÀNG</strong>
+          <small>75 năm · 1951 – 2026</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="#gioi-thieu" class="nav-link">Giới thiệu</a>
+        <a href="#thanh-vien" class="nav-link">Thành viên</a>
+        <a href="#san-pham" class="nav-link">Sản phẩm dự thi</a>
+        <a href="#thong-diep" class="nav-link">Thông điệp</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="sound-btn" id="soundBtn" aria-pressed="false" title="Bật hoặc tắt nhạc nền">
+          <span aria-hidden="true" id="soundIcon">♫</span>
+          <span class="label-text" id="soundLabel">Nhạc: Tắt</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Mở menu điều hướng">☰</button>
+      </div>
+    </header>
+
+    <!-- Menu di động -->
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Menu di động">
+      <a href="#gioi-thieu">Giới thiệu nhóm</a>
+      <a href="#thanh-vien">Thành viên nhóm (08)</a>
+      <a href="#san-pham">Dấu ấn sáng tạo (13)</a>
+      <a href="#thong-diep">Thông điệp</a>
+    </nav>
+
+    <main id="top">
+      <!-- HERO: TỔNG QUAN TRIỂN LÃM SỐ -->
+      <section class="hero" aria-label="Trang chủ triển lãm">
+        <div class="hero-inner">
+          <div class="hero-badge">★ Triển lãm số kỷ niệm 75 năm truyền thống</div>
+          <h2 class="hero-title">NHÓM SAO VÀNG</h2>
+          <div class="hero-ornament" aria-hidden="true">★</div>
+          <p class="hero-subtitle">TỰ HÀO TRUYỀN THỐNG – VỮNG BƯỚC TƯƠNG LAI</p>
+          <p class="hero-desc">Cuộc thi tìm hiểu 75 năm Ngày truyền thống Văn phòng Cơ quan Cảnh sát điều tra</p>
+          <div class="hero-dates">(31/12/1951 – 31/12/2026)</div>
+
+          <div class="hero-actions">
+            <a href="#san-pham" class="btn-gold">
+              <span>Tham quan triển lãm</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="#thanh-vien" class="btn-outline-gold">Hồ sơ thành viên</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Thông số nổi bật">
+            <div class="metric-item">
+              <strong data-count="75" data-pad="2">75</strong>
+              <span>Năm truyền thống vẻ vang</span>
+            </div>
+            <div class="metric-item">
+              <strong data-count="8" data-pad="2">08</strong>
+              <span>Thành viên Nhóm Sao Vàng</span>
+            </div>
+            <div class="metric-item">
+              <strong data-count="13" data-pad="2">13</strong>
+              <span>Sản phẩm dự thi trưng bày</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DẢI CHẠY CHỮ TRANG TRỌNG (MARQUEE TICKER) -->
+      <div class="marquee-band" aria-label="Dải khẩu hiệu truyền thống">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>★ NHÓM SAO VÀNG</span>
+            <span>75 NĂM NGÀY TRUYỀN THỐNG VĂN PHÒNG CƠ QUAN CSĐT (31/12/1951 – 31/12/2026)</span>
+            <span>ĐOÀN KẾT – KỶ CƯƠNG – TRÁCH NHIỆM – SÁNG TẠO</span>
+            <span>★ TỰ HÀO TRUYỀN THỐNG – VỮNG BƯỚC TƯƠNG LAI</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>★ NHÓM SAO VÀNG</span>
+            <span>75 NĂM NGÀY TRUYỀN THỐNG VĂN PHÒNG CƠ QUAN CSĐT (31/12/1951 – 31/12/2026)</span>
+            <span>ĐOÀN KẾT – KỶ CƯƠNG – TRÁCH NHIỆM – SÁNG TẠO</span>
+            <span>★ TỰ HÀO TRUYỀN THỐNG – VỮNG BƯỚC TƯƠNG LAI</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHẦN 2. GIỚI THIỆU NHÓM -->
+      <section class="section about-section" id="gioi-thieu">
+        <div class="section-inner">
+          <div class="section-head reveal">
+            <div class="section-kicker">Giới thiệu nhóm</div>
+            <h2 class="section-title">DẤU ẤN NHÓM SAO VÀNG</h2>
+            <div class="gold-divider"></div>
+          </div>
+
+          <div class="about-card reveal">
+            <p>
+              Nhóm Sao Vàng tham gia Cuộc thi tìm hiểu 75 năm Ngày truyền thống Văn phòng Cơ quan Cảnh sát điều tra với tinh thần nghiêm túc, trách nhiệm và cầu thị.
+            </p>
+            <p>
+              Thông qua quá trình nghiên cứu, sưu tầm tư liệu, trao đổi chuyên môn và xây dựng các sản phẩm dự thi, các thành viên cùng tìm hiểu chặng đường hình thành, xây dựng, chiến đấu và trưởng thành của lực lượng; qua đó nhận thức sâu sắc hơn những giá trị lịch sử, truyền thống và trách nhiệm tiếp nối trong giai đoạn mới.
+            </p>
+
+            <div class="motto-ribbon">
+              <span class="motto-label">Phương châm hoạt động</span>
+              <div class="motto-pillars">
+                <span>ĐOÀN KẾT</span>
+                <span class="dot" aria-hidden="true">◆</span>
+                <span>KỶ CƯƠNG</span>
+                <span class="dot" aria-hidden="true">◆</span>
+                <span>TRÁCH NHIỆM</span>
+                <span class="dot" aria-hidden="true">◆</span>
+                <span>SÁNG TẠO</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PHẦN 3. THÀNH VIÊN NHÓM -->
+      <section class="section members-section" id="thanh-vien">
+        <div class="section-inner">
+          <div class="section-head reveal">
+            <div class="section-kicker">Hồ sơ thành viên</div>
+            <h2 class="section-title">THÀNH VIÊN NHÓM SAO VÀNG</h2>
+            <p class="section-lead">
+              Danh sách 08 thành viên tham gia cuộc thi. Nhấn vào từng hồ sơ cá nhân để xem chi tiết thông tin cấp bậc và đơn vị công tác, học tập.
+            </p>
+            <div class="gold-divider"></div>
+          </div>
+
+          <div class="member-grid" id="memberGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- PHẦN 4. DẤU ẤN SÁNG TẠO – CÁC SẢN PHẨM DỰ THI (TRỌNG TÂM) -->
+      <section class="section exhibition-section" id="san-pham">
+        <div class="section-inner">
+          <div class="section-head reveal">
+            <div class="section-kicker">Không gian triển lãm trực tuyến</div>
+            <h2 class="section-title">DẤU ẤN SÁNG TẠO – CÁC SẢN PHẨM DỰ THI</h2>
+            <p class="section-lead">
+              “Từ niềm tự hào về truyền thống 75 năm xây dựng và trưởng thành của lực lượng Văn phòng Cơ quan Cảnh sát điều tra, Nhóm Sao Vàng đã xây dựng hệ thống sản phẩm dự thi đa dạng, kết hợp giữa tư liệu lịch sử, hình thức trưng bày trực quan và ứng dụng công nghệ số.”
+            </p>
+            <div class="gold-divider"></div>
+          </div>
+
+          <!-- Bộ lọc nhóm sản phẩm -->
+          <div class="filter-bar reveal" id="filterBar" role="tablist" aria-label="Lọc nhóm sản phẩm dự thi"></div>
+
+          <!-- Không gian trưng bày sản phẩm theo 4 nhóm -->
+          <div id="exhibitionContainer"></div>
+        </div>
+      </section>
+
+      <!-- PHẦN 5. THÔNG ĐIỆP CỦA NHÓM -->
+      <section class="message-section" id="thong-diep">
+        <div class="message-inner reveal">
+          <div class="message-kicker">Thông điệp của nhóm</div>
+          <h2 class="message-title">TIẾP NỐI TRUYỀN THỐNG – KIẾN TẠO TƯƠNG LAI</h2>
+          <p class="message-quote">
+            “Tìm hiểu lịch sử để hiểu sâu sắc hơn chặng đường đã qua; trân trọng những đóng góp, hy sinh của các thế hệ đi trước. Phát huy tinh thần trách nhiệm, ý thức học tập, nghiên cứu và quyết tâm góp phần gìn giữ, lan tỏa truyền thống vẻ vang của lực lượng Cảnh sát điều tra.”
+          </p>
+
+          <div class="closing-lockup">
+            <div class="closing-star" aria-hidden="true">★</div>
+            <p class="closing-team">NHÓM SAO VÀNG</p>
+            <p class="closing-slogan">TỰ HÀO TRUYỀN THỐNG – TIẾP BƯỚC CHA ANH.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>NHÓM SAO VÀNG</strong> · CUỘC THI TÌM HIỂU 75 NĂM NGÀY TRUYỀN THỐNG VĂN PHÒNG CƠ QUAN CẢNH SÁT ĐIỀU TRA</p>
+      <p>31/12/1951 – 31/12/2026</p>
+    </footer>
+  </div>
+
+  <!-- MODAL HỒ SƠ THÀNH VIÊN -->
+  <div class="modal-backdrop" id="profileModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="profileModalName">
+    <div class="profile-box">
+      <button type="button" class="modal-close" id="closeProfileBtn" aria-label="Đóng hồ sơ thành viên">×</button>
+      <div class="profile-inner">
+        <div class="profile-photo" id="profileModalPhoto"></div>
+        <div class="profile-info">
+          <div class="profile-kicker" id="profileModalIndex">Hồ sơ thành viên</div>
+          <h3 id="profileModalName">Tên thành viên</h3>
+          <div class="gold-divider" style="margin: 12px 0 0; width: 64px; background: var(--gold);"></div>
+          <ul class="profile-meta-list">
+            <li>
+              <strong>Cấp bậc / Chức danh</strong>
+              <span id="profileModalRank"></span>
+            </li>
+            <li>
+              <strong>Đơn vị công tác / học tập</strong>
+              <span id="profileModalUnit"></span>
+            </li>
+            <li>
+              <strong>Cuộc thi tham gia</strong>
+              <span>Cuộc thi tìm hiểu 75 năm Ngày truyền thống Văn phòng Cơ quan Cảnh sát điều tra (31/12/1951 – 31/12/2026)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX XEM LỚN SẢN PHẨM -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-box">
+      <button type="button" class="modal-close" id="closeLightboxBtn" aria-label="Đóng xem lớn">×</button>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Sản phẩm trước">‹</button>
+        <img id="lightboxImg" src="" alt="">
+        <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Sản phẩm tiếp theo">›</button>
+      </div>
+      <div class="lightbox-info">
+        <div class="lightbox-info-main">
+          <div class="lightbox-group" id="lightboxGroup"></div>
+          <h3 class="lightbox-title" id="lightboxTitle"></h3>
+          <p class="lightbox-desc" id="lightboxDesc"></p>
+        </div>
+        <div id="lightboxActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Trình điều khiển nhạc nền thu gọn (hiện khi bật nhạc) -->
+  <div class="music-pill" id="musicPill" aria-live="polite">
+    <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="music-track-name" id="musicTrackName">Nguyện Thề Vì Bình Yên</span>
+    <button type="button" class="music-next-btn" id="musicNextBtn" title="Chuyển bài tiếp theo" aria-label="Chuyển bài tiếp theo">⏭</button>
+  </div>
+
+  <!-- Nút quay về đầu trang -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Quay về đầu trang" title="Về đầu trang">↑</button>
+
+  <!-- Tệp âm thanh MP3 tùy chọn -->
+  <audio id="bgMusic" loop preload="none"></audio>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

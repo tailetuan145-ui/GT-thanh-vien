@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#4e1320"/>
+      <stop offset="65%" stop-color="#22070c"/>
+      <stop offset="100%" stop-color="#100305"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5e0ab"/>
+      <stop offset="50%" stop-color="#c99e4e"/>
+      <stop offset="100%" stop-color="#876123"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#bg)"/>
+  <rect x="18" y="18" width="764" height="504" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.4"/>
+  <!-- Architectural Isometric 75-Year Museum Model -->
+  <g transform="translate(400,265)">
+    <!-- Base Table -->
+    <polygon points="0,126 -282,12 0,-102 282,12" fill="#2c0c12" stroke="url(#gold)" stroke-width="2"/>
+    <polygon points="-282,12 0,126 0,148 -282,34" fill="#1a0509" stroke="url(#gold)" stroke-width="1"/>
+    <polygon points="282,12 0,126 0,148 282,34" fill="#3a0f18" stroke="url(#gold)" stroke-width="1"/>
+    <!-- Inner Floor Grid -->
+    <polygon points="0,104 -232,12 0,-80 232,12" fill="#fbf5e9" opacity="0.1"/>
+    <!-- Back Exhibition Walls -->
+    <polygon points="-175,-8 0,-78 0,-158 -175,-88" fill="#5b101d" stroke="url(#gold)" stroke-width="1.5"/>
+    <polygon points="175,-8 0,-78 0,-158 175,-88" fill="#420b15" stroke="url(#gold)" stroke-width="1.5"/>
+    <!-- Mini Gallery Frames on Left Wall -->
+    <polygon points="-140,-42 -96,-60 -96,-102 -140,-84" fill="#f0d99e" opacity="0.8"/>
+    <polygon points="-72,-69 -28,-87 -28,-129 -72,-111" fill="#f0d99e" opacity="0.65"/>
+    <!-- Mini Gallery Frames on Right Wall -->
+    <polygon points="28,-87 72,-69 72,-111 28,-129" fill="#f0d99e" opacity="0.65"/>
+    <polygon points="96,-60 140,-42 140,-84 96,-102" fill="#f0d99e" opacity="0.8"/>
+    <!-- Central Monumental 75 Pillar -->
+    <polygon points="0,24 -44,6 -44,-54 0,-36" fill="#6b1625" stroke="url(#gold)" stroke-width="1.5"/>
+    <polygon points="0,24 44,6 44,-54 0,-36" fill="#4a0e19" stroke="url(#gold)" stroke-width="1.5"/>
+    <polygon points="0,-36 -44,-54 0,-72 44,-54" fill="url(#gold)"/>
+    <text x="0" y="-108" text-anchor="middle" fill="#f5e0ab" font-family="Georgia,serif" font-size="24" font-weight="bold" letter-spacing="3">75</text>
+    <!-- Side Display Plinths -->
+    <polygon points="-110,40 -140,28 -140,-2 -110,10" fill="#d8b56d" opacity="0.7"/>
+    <polygon points="-110,40 -80,28 -80,-2 -110,10" fill="#9d7430" opacity="0.7"/>
+    <polygon points="110,40 80,28 80,-2 110,10" fill="#d8b56d" opacity="0.7"/>
+    <polygon points="110,40 140,28 140,-2 110,10" fill="#9d7430" opacity="0.7"/>
+    <!-- Overhead Canopy Accent -->
+    <polygon points="0,-138 -70,-166 0,-194 70,-166" fill="none" stroke="url(#gold)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </g>
+  <rect x="240" y="446" width="320" height="44" rx="2" fill="#23080d" stroke="url(#gold)" stroke-width="1"/>
+  <text x="400" y="465" text-anchor="middle" fill="#f0d99e" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.5">NHÓM B · HIỆN VẬT 09</text>
+  <text x="400" y="481" text-anchor="middle" fill="#ead4a4" font-family="Georgia,serif" font-size="12" letter-spacing="2">MÔ HÌNH BẢO TÀNG 75 NĂM</text>
+</svg>

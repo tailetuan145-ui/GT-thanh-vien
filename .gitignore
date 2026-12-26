@@ -1,0 +1,12 @@
+# Exclude large raw portrait duplicates (optimized versions are in images/members/)
+99. Lê Tuấn Tài.jpg
+LÊ ĐÌNH PHÚC.JPG
+NGUYEN  VAN THANH thu dong.png
+NGUYỄN KHẮC CHIẾN.jpg
+NGUYỄN PHAN HIỀN ANH.png
+TRỊNH LONG VŨ.jpg
+doi_thi_75_nam_vp_co_quan_csdt.html
+# Exclude duplicate root MP3s (served cleanly from audio/)
+/*.mp3
+.DS_Store
+Thumbs.db
