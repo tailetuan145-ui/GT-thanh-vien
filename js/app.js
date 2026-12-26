@@ -38,29 +38,29 @@
     introOpened = true;
     enterSiteBtn.disabled = true;
 
-    // 1. Phá dấu sáp + vòng sóng vàng + mở nắp + bung tia sao vàng
+    // 1. Phá dấu sáp + vòng sóng vàng + mở nắp + bung tia sao vàng (chậm rãi, mượt mà)
     archiveEnvelope.classList.add("open");
     spawnStarBurst();
 
-    // 2. Sau khi rút nhẹ hồ sơ, cả phong bì nhún nhẹ rồi bay vút lên
+    // 2. Sau khi rút hồ sơ êm ái, cả phong bì nhún nhẹ rồi bay lên mượt
     setTimeout(() => {
       archiveEnvelope.classList.add("fly-away");
-    }, 680);
+    }, 980);
 
-    // 3. Làm mờ nền chào mừng & lộ Hero chính mượt mà (~1.45s tổng)
+    // 3. Làm mờ nền chào mừng & lộ Hero chính mượt mà (~2.1s tổng)
     setTimeout(() => {
       introOverlay.classList.add("dismiss");
       siteMain.classList.add("ready");
       document.body.classList.remove("locked");
       window.scrollTo({ top: 0, behavior: "auto" });
       observeReveals();
-    }, 980);
+    }, 1360);
 
     setTimeout(() => {
       if (introOverlay && introOverlay.parentNode) {
         introOverlay.parentNode.removeChild(introOverlay);
       }
-    }, 1900);
+    }, 2450);
   }
 
   enterSiteBtn.addEventListener("click", openExhibition);

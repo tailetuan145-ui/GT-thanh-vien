@@ -29,7 +29,7 @@ window.SAO_VANG_DATA = {
       dob: "",
       phone: "",
       email: "",
-      image: "" // Cập nhật ảnh chân dung tại đây, ví dụ: "images/members/nguyen-thi-hong-thuy.jpg"
+      image: "images/members/nguyen-thi-hong-thuy.jpg?v=20261226i"
     },
     {
       id: "02",
@@ -40,7 +40,7 @@ window.SAO_VANG_DATA = {
       dob: "",
       phone: "0918844630",
       email: "nkchienster@gmail.com",
-      image: "images/members/nguyen-khac-chien.jpg"
+      image: "images/members/nguyen-khac-chien.jpg?v=20261226i"
     },
     {
       id: "03",
@@ -51,7 +51,7 @@ window.SAO_VANG_DATA = {
       dob: "",
       phone: "0767977979",
       email: "vanthanhnguyen2401@gmail.com",
-      image: "images/members/nguyen-van-thanh.jpg"
+      image: "images/members/nguyen-van-thanh.jpg?v=20261226i"
     },
     {
       id: "04",
@@ -73,7 +73,7 @@ window.SAO_VANG_DATA = {
       dob: "04/05/1992",
       phone: "0935417888",
       email: "nguyenphanhienanh451992@gmail.com",
-      image: "images/members/nguyen-phan-hien-anh.jpg"
+      image: "images/members/nguyen-phan-hien-anh.jpg?v=20261226i"
     },
     {
       id: "06",
@@ -84,7 +84,7 @@ window.SAO_VANG_DATA = {
       dob: "14/05/2005",
       phone: "0968833875",
       email: "tailetuan145@gmail.com",
-      image: "images/members/le-tuan-tai.jpg"
+      image: "images/members/le-tuan-tai.jpg?v=20261226i"
     },
     {
       id: "07",
@@ -95,7 +95,7 @@ window.SAO_VANG_DATA = {
       dob: "23/06/2003",
       phone: "0962944901",
       email: "phucdinh1570@gmail.com",
-      image: "images/members/le-dinh-phuc.jpg"
+      image: "images/members/le-dinh-phuc.jpg?v=20261226i"
     },
     {
       id: "08",
@@ -106,7 +106,7 @@ window.SAO_VANG_DATA = {
       dob: "17/10/2006",
       phone: "0972831679",
       email: "vuvu171006@gmail.com",
-      image: "images/members/trinh-long-vu.jpg"
+      image: "images/members/trinh-long-vu.jpg?v=20261226i"
     }
   ],
 
