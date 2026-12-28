@@ -38,6 +38,11 @@
     introOpened = true;
     enterSiteBtn.disabled = true;
 
+    // Tự động bật nhạc ngay khi người dùng mở thư (tuân thủ chính sách trình duyệt vì có thao tác bấm)
+    if (typeof playCurrentTrack === "function") {
+      playCurrentTrack();
+    }
+
     // 1. Phá dấu sáp + vòng sóng vàng + mở nắp + bung tia sao vàng (chậm rãi, mượt mà)
     archiveEnvelope.classList.add("open");
     spawnStarBurst();

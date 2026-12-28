@@ -30,10 +30,10 @@ window.SAO_VANG_DATA = {
       name: "Nguyễn Thị Hồng Thuỷ",
       fullName: "Thượng tá Nguyễn Thị Hồng Thuỷ",
       unit: "Phó trưởng Khoa Ngoại ngữ",
-      dob: "",
-      phone: "",
-      email: "",
-      image: "images/members/nguyen-thi-hong-thuy.jpg?v=20261226i"
+      dob: "26/9/1975",
+      phone: "098 8530234",
+      email: "hongthuy206875@gmail.com",
+      image: "images/members/nguyen-thi-hong-thuy.jpg?v=20261228a"
     },
     {
       id: "02",
@@ -41,10 +41,10 @@ window.SAO_VANG_DATA = {
       name: "Nguyễn Khắc Chiến",
       fullName: "Thượng tá Nguyễn Khắc Chiến",
       unit: "Giảng viên Khoa Toán – Tin học và Ứng dụng KHCN trong PCTP",
-      dob: "",
+      dob: "6/10/1980",
       phone: "0918844630",
       email: "nkchienster@gmail.com",
-      image: "images/members/nguyen-khac-chien.jpg?v=20261226i"
+      image: "images/members/nguyen-khac-chien.jpg?v=20261228a"
     },
     {
       id: "03",
@@ -52,10 +52,10 @@ window.SAO_VANG_DATA = {
       name: "Nguyễn Văn Thành",
       fullName: "Đại uý Nguyễn Văn Thành",
       unit: "Giảng viên Khoa Quản lý hành chính về trật tự xã hội",
-      dob: "",
+      dob: "24/01/1989",
       phone: "0767977979",
       email: "vanthanhnguyen2401@gmail.com",
-      image: "images/members/nguyen-van-thanh.jpg?v=20261226i"
+      image: "images/members/nguyen-van-thanh.jpg?v=20261228a"
     },
     {
       id: "04",
@@ -63,10 +63,10 @@ window.SAO_VANG_DATA = {
       name: "Nguyễn Văn Đào",
       fullName: "Đại uý Nguyễn Văn Đào",
       unit: "Khoa Cảnh sát vũ trang",
-      dob: "",
-      phone: "",
-      email: "",
-      image: "" // Cập nhật ảnh chân dung tại đây, ví dụ: "images/members/nguyen-van-dao.jpg"
+      dob: "07/10/1989",
+      phone: "0988423344",
+      email: "nguyendaoqsvt@gmail.com",
+      image: "images/members/nguyen-van-dao.jpg?v=20261228a"
     },
     {
       id: "05",
@@ -77,7 +77,7 @@ window.SAO_VANG_DATA = {
       dob: "04/05/1992",
       phone: "0935417888",
       email: "nguyenphanhienanh451992@gmail.com",
-      image: "images/members/nguyen-phan-hien-anh.jpg?v=20261226i"
+      image: "images/members/nguyen-phan-hien-anh.jpg?v=20261228a"
     },
     {
       id: "06",
@@ -88,7 +88,7 @@ window.SAO_VANG_DATA = {
       dob: "14/05/2005",
       phone: "0968833875",
       email: "tailetuan145@gmail.com",
-      image: "images/members/le-tuan-tai.jpg?v=20261226i"
+      image: "images/members/le-tuan-tai.jpg?v=20261228a"
     },
     {
       id: "07",
@@ -99,7 +99,7 @@ window.SAO_VANG_DATA = {
       dob: "23/06/2003",
       phone: "0962944901",
       email: "phucdinh1570@gmail.com",
-      image: "images/members/le-dinh-phuc.jpg?v=20261226i"
+      image: "images/members/le-dinh-phuc.jpg?v=20261228a"
     },
     {
       id: "08",
@@ -110,7 +110,7 @@ window.SAO_VANG_DATA = {
       dob: "17/10/2006",
       phone: "0972831679",
       email: "vuvu171006@gmail.com",
-      image: "images/members/trinh-long-vu.jpg?v=20261226i"
+      image: "images/members/trinh-long-vu.jpg?v=20261228a"
     }
   ],
 
